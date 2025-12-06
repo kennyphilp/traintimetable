@@ -1,0 +1,1000 @@
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AACHEN", "nalco": "081601", "stanox": "00005", "crs_code": null, "description": null, "tps_description": "AACHEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABARASQ", "nalco": "027400", "stanox": null, "crs_code": "AER", "description": "SQWAR ALBAN SQ", "tps_description": "SQWAR ALBAN SQ"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABCWM", "nalco": "385964", "stanox": "78128", "crs_code": null, "description": null, "tps_description": "ABERCWMBOI"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABDAPEN", "nalco": "398202", "stanox": null, "crs_code": "XPZ", "description": null, "tps_description": "PENYWAUN BUS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABDARAR", "nalco": "398204", "stanox": "78102", "crs_code": "XCB", "description": "ABDARAR", "tps_description": "ABERDARE PLATFORM 2"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABDARE", "nalco": "398200", "stanox": "78100", "crs_code": "ABA", "description": "ABERDARE", "tps_description": "ABERDARE PLATFORM 1"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABDATRE", "nalco": "398203", "stanox": null, "crs_code": "XTO", "description": null, "tps_description": "TRECYNON BUS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABDO", "nalco": "909000", "stanox": "03295", "crs_code": "AUR", "description": "ABERDOUR", "tps_description": "ABERDOUR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABDVY", "nalco": "443500", "stanox": "64409", "crs_code": "AVY", "description": "ABERDOVEY", "tps_description": "ABERDOVEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABER", "nalco": "381300", "stanox": "78371", "crs_code": "ABE", "description": "ABER", "tps_description": "ABER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABGLELE", "nalco": "244800", "stanox": "40073", "crs_code": "AGL", "description": "ABERGELE & PENSN", "tps_description": "ABERGELE & PENSARN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABGNWYN", "nalco": "192462", "stanox": null, "crs_code": null, "description": null, "tps_description": "ABERGYNOLWYN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABHL811", "nalco": "937802", "stanox": "04311", "crs_code": null, "description": null, "tps_description": "EDINBURGH SIGNAL 811"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABHLJN", "nalco": "937800", "stanox": "04309", "crs_code": null, "description": null, "tps_description": "ABBEYHILL JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABHLTB", "nalco": "937801", "stanox": "04308", "crs_code": null, "description": null, "tps_description": "ABBEYHILL TURNBACK SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABIN521", "nalco": "969702", "stanox": "07937", "crs_code": null, "description": null, "tps_description": "ABINGTON MC521 SIGNAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABIN528", "nalco": "969703", "stanox": "07938", "crs_code": null, "description": null, "tps_description": "ABINGTON MC528 SIGNAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABINCE", "nalco": "969765", "stanox": "07947", "crs_code": null, "description": null, "tps_description": "ABINGTON C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABINDPL", "nalco": "969767", "stanox": "07971", "crs_code": null, "description": null, "tps_description": "ABINGTON D.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABINDS", "nalco": "969770", "stanox": "07948", "crs_code": null, "description": null, "tps_description": "ABINGTON DOWN SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABINGTN", "nalco": "969700", "stanox": "07972", "crs_code": null, "description": null, "tps_description": "ABINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABINUPL", "nalco": "969769", "stanox": "07970", "crs_code": null, "description": null, "tps_description": "ABINGTON U.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABINUS", "nalco": "969701", "stanox": "07939", "crs_code": null, "description": null, "tps_description": "ABINGTON UP SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABNGHST", "nalco": "303002", "stanox": null, "crs_code": "XAE", "description": null, "tps_description": "ABINGDON (BUS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABNGSTR", "nalco": "303007", "stanox": null, "crs_code": null, "description": null, "tps_description": "ABINGDON STRATTON WAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRBEG", "nalco": "369600", "stanox": "76639", "crs_code": null, "description": null, "tps_description": "ABERBEEG JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRC187", "nalco": "380101", "stanox": "78203", "crs_code": null, "description": null, "tps_description": "ABERCYNON SIGNAL A187"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRCJN", "nalco": "380113", "stanox": "78205", "crs_code": null, "description": null, "tps_description": "ABERCYNON JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRCYNS", "nalco": "380100", "stanox": "78204", "crs_code": "ACY", "description": "ABERCYNON", "tps_description": "ABERCYNON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD15", "nalco": "897606", "stanox": "02066", "crs_code": null, "description": null, "tps_description": "ABERDEEN SIG A15"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD222", "nalco": "897604", "stanox": "02085", "crs_code": null, "description": null, "tps_description": "NEWTONHILL SIG A222"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD223", "nalco": "897605", "stanox": "02087", "crs_code": null, "description": null, "tps_description": "NEWTONHILL SIG A223"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD229", "nalco": "897689", "stanox": "02092", "crs_code": null, "description": null, "tps_description": "ABERDEEN A229 SIGNAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD230", "nalco": "897687", "stanox": "02091", "crs_code": null, "description": null, "tps_description": "ABERDEEN A230 SIGNAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD27", "nalco": "897617", "stanox": "02080", "crs_code": null, "description": null, "tps_description": "ABERDEEN SIG A27"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD55", "nalco": "897685", "stanox": "02089", "crs_code": null, "description": null, "tps_description": "ABERDEEN A55 SIGNAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD56", "nalco": "897686", "stanox": "02090", "crs_code": null, "description": null, "tps_description": "ABERDEEN A56 SIGNAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD75", "nalco": "897614", "stanox": "02078", "crs_code": null, "description": null, "tps_description": "ABERDEEN SIG A75"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRD77", "nalco": "897615", "stanox": "02079", "crs_code": null, "description": null, "tps_description": "ABERDEEN SIG A77"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDCH", "nalco": "897678", "stanox": "02075", "crs_code": "XAC", "description": null, "tps_description": "ABERDEEN CLAYHILLS CAR.M.D"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDEEN", "nalco": "897600", "stanox": "02071", "crs_code": "ABD", "description": "ABERDEEN", "tps_description": "ABERDEEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDFDS", "nalco": "897663", "stanox": "02083", "crs_code": null, "description": null, "tps_description": "ABERDEEN FERRYHILL DN SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDFGL", "nalco": "887016", "stanox": "02084", "crs_code": null, "description": null, "tps_description": "ABERDEEN FERRYHILL G.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDFJN", "nalco": "897662", "stanox": "02082", "crs_code": null, "description": null, "tps_description": "ABERDEEN FERRYHILL JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDFTT", "nalco": "887011", "stanox": "02088", "crs_code": null, "description": null, "tps_description": "ABERDEEN FERRYHILL TT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDFUS", "nalco": "887012", "stanox": "02086", "crs_code": null, "description": null, "tps_description": "ABERDEEN FERRYHILL UP SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDNS", "nalco": "897610", "stanox": "02067", "crs_code": null, "description": null, "tps_description": "ABERDEEN NORTH SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDSVC", "nalco": "887014", "stanox": null, "crs_code": null, "description": null, "tps_description": "ABERDEEN SERVICE CO."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDWAT", "nalco": "887300", "stanox": "02061", "crs_code": null, "description": null, "tps_description": "ABERDEEN WATERLOO"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDWCR", "nalco": "887320", "stanox": "02070", "crs_code": null, "description": null, "tps_description": "ABERDEEN WATERLOO COLAS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRDWGB", "nalco": "887050", "stanox": "02062", "crs_code": null, "description": null, "tps_description": "ABERDEEN WATERLOO (GBRF)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRE", "nalco": "444000", "stanox": "64506", "crs_code": "ABH", "description": "ABERERCH", "tps_description": "ABERERCH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRFRWD", "nalco": "431600", "stanox": null, "crs_code": "AFD", "description": null, "tps_description": "ABERFFRWD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRGPGN", "nalco": "360240", "stanox": "76248", "crs_code": null, "description": null, "tps_description": "PENPERGWN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRGS38", "nalco": "360201", "stanox": "76253", "crs_code": null, "description": null, "tps_description": "ABERGAVENNY SIG 38"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRGS42", "nalco": "360202", "stanox": "76249", "crs_code": null, "description": null, "tps_description": "ABERGAVENNY SIG AY42"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRGUS", "nalco": "360220", "stanox": "76250", "crs_code": null, "description": null, "tps_description": "ABERGAVENNY UP SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRGVNY", "nalco": "360200", "stanox": "76251", "crs_code": "AGV", "description": "ABERGAVENNY", "tps_description": "ABERGAVENNY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRPGWM", "nalco": "421686", "stanox": "79519", "crs_code": null, "description": null, "tps_description": "ABERPERGWM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRYAFO", "nalco": "430304", "stanox": "64505", "crs_code": null, "description": null, "tps_description": "AFON WEN LC"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRYCRL", "nalco": "430307", "stanox": "64612", "crs_code": null, "description": null, "tps_description": "ABERYSTWYTH KRONO COLAS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRYRRL", "nalco": "430305", "stanox": "64609", "crs_code": null, "description": null, "tps_description": "ABERYSTWYTH RUN ROUND LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRYSHE", "nalco": "430311", "stanox": "64608", "crs_code": null, "description": null, "tps_description": "ABERYSTWYTH SHELL SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRYSNS", "nalco": "430310", "stanox": null, "crs_code": null, "description": null, "tps_description": "ABERYSTWYTH STN SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABRYSTH", "nalco": "430300", "stanox": "64607", "crs_code": "AYW", "description": "ABERYSTWYTH", "tps_description": "ABERYSTWYTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTH", "nalco": "380400", "stanox": "78903", "crs_code": null, "description": null, "tps_description": "ABERTHAW"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTH222", "nalco": "308401", "stanox": "78916", "crs_code": null, "description": null, "tps_description": "ABERTHAW AW222"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTH231", "nalco": "308402", "stanox": "78919", "crs_code": null, "description": null, "tps_description": "ABERTHAW AW231"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTH433", "nalco": "380409", "stanox": "78917", "crs_code": null, "description": null, "tps_description": "ABERTHAW SIG CF3433"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTH440", "nalco": "380408", "stanox": "78918", "crs_code": null, "description": null, "tps_description": "ABERTHAW SIG CF3440"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHA13", "nalco": "380410", "stanox": "78904", "crs_code": null, "description": null, "tps_description": "ABERTHAW SIGNAL A13"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHA39", "nalco": "380405", "stanox": "78900", "crs_code": null, "description": null, "tps_description": "ABERTHAW SIGNAL A39"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHCFH", "nalco": "380402", "stanox": "78910", "crs_code": null, "description": null, "tps_description": "ABERTHAW PS CRIP SDG FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHCRL", "nalco": "380420", "stanox": "78912", "crs_code": null, "description": null, "tps_description": "ABERTHAW PS COLAS RAIL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHLAF", "nalco": "380423", "stanox": "78902", "crs_code": null, "description": null, "tps_description": "ABERTHAW CEMENT WKS LAFARG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHOSD", "nalco": "380426", "stanox": "78904", "crs_code": null, "description": null, "tps_description": "ABERTHAW N.P.OIL SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHPS", "nalco": "380425", "stanox": "78904", "crs_code": null, "description": null, "tps_description": "ABERTHAW POWER STATION EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHPST", "nalco": "380429", "stanox": "78908", "crs_code": null, "description": null, "tps_description": "ABERTHAW PWR STN FLINE HVY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHRCP", "nalco": "380428", "stanox": "78906", "crs_code": null, "description": null, "tps_description": "ABERTHAW REC SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHRFH", "nalco": "380403", "stanox": "78911", "crs_code": null, "description": null, "tps_description": "ABERTHAW DN REC SDG FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHTCR", "nalco": "380404", "stanox": "78920", "crs_code": null, "description": null, "tps_description": "ABERTHAW TARMAC COLAS RAIL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTHWCC", "nalco": "380424", "stanox": "78905", "crs_code": null, "description": null, "tps_description": "ABERTHAW CEMENT WORKS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTS654", "nalco": "470401", "stanox": "67373", "crs_code": null, "description": null, "tps_description": "ABBOTSWOOD JN BA7654 SIG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABTSWDJ", "nalco": "470412", "stanox": "67371", "crs_code": "XAY", "description": null, "tps_description": "ABBOTSWOOD JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABWD", "nalco": "513100", "stanox": "88601", "crs_code": "ABW", "description": "ABBEY WOOD", "tps_description": "ABBEY WOOD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABWDARJ", "nalco": "773301", "stanox": "88606", "crs_code": null, "description": null, "tps_description": "ALSIKE ROAD JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABWDER", "nalco": "773302", "stanox": "88605", "crs_code": null, "description": null, "tps_description": "ABBEY WOOD ENGINEERING RD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABWDXR", "nalco": "773300", "stanox": "88607", "crs_code": "ABX", "description": "ABBEY WOOD EL", "tps_description": "ABBEY WOOD (CROSSRAIL)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ABWDXRS", "nalco": "773303", "stanox": "88608", "crs_code": null, "description": null, "tps_description": "ABBEY WOOD CROSSRAIL SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACBG", "nalco": "228700", "stanox": "37001", "crs_code": "ACB", "description": "ACTON BRIDGE", "tps_description": "ACTON BRIDGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACGJN", "nalco": "238401", "stanox": "35555", "crs_code": null, "description": null, "tps_description": "ACTON GRANGE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACGJNLX", "nalco": "238402", "stanox": "35588", "crs_code": null, "description": null, "tps_description": "NORTON LC (ACTON GRANGE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHANLT", "nalco": "860000", "stanox": "01081", "crs_code": "AAT", "description": "ACHANALT", "tps_description": "ACHANALT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHERES", "nalco": "080660", "stanox": "00752", "crs_code": null, "description": null, "tps_description": "ACHERES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHHBLC", "nalco": "860210", "stanox": "01078", "crs_code": null, "description": null, "tps_description": "BALNACRA L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHHSHL", "nalco": "860200", "stanox": "01078", "crs_code": "ACH", "description": "ACHNASHELLACH", "tps_description": "ACHNASHELLACH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHILCK", "nalco": "945700", "stanox": "08825", "crs_code": "AUK", "description": "AUCHINLECK", "tps_description": "AUCHINLECK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHLDH", "nalco": "864770", "stanox": "01028", "crs_code": null, "description": null, "tps_description": "ACHEILDH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHNGRY", "nalco": "970415", "stanox": "04120", "crs_code": null, "description": null, "tps_description": "AUCHENGRAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHNSCE", "nalco": "860161", "stanox": "01080", "crs_code": null, "description": null, "tps_description": "ACHNASHEEN C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACHNSHN", "nalco": "860100", "stanox": "01079", "crs_code": "ACN", "description": "ACHNASHEEN", "tps_description": "ACHNASHEEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACKLNGT", "nalco": "766200", "stanox": "12115", "crs_code": "ACK", "description": "ACKLINGTON", "tps_description": "ACKLINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACLE", "nalco": "728600", "stanox": "48056", "crs_code": "ACL", "description": "ACLE", "tps_description": "ACLE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACOCKSG", "nalco": "452900", "stanox": "66430", "crs_code": "ACG", "description": "ACOCKS GREEN", "tps_description": "ACOCKS GREEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACRNGTN", "nalco": "255200", "stanox": "29061", "crs_code": "ACR", "description": "ACCRINGTON", "tps_description": "ACCRINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACRNGXC", "nalco": "255201", "stanox": "29064", "crs_code": null, "description": null, "tps_description": "ACCRINGTON CROSSOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTCWHF", "nalco": "140401", "stanox": "72235", "crs_code": null, "description": null, "tps_description": "ACTON CANAL WHARF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTNCTL", "nalco": "140400", "stanox": "72252", "crs_code": "ACC", "description": "ACTON CENTRAL", "tps_description": "ACTON CENTRAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTNLRG", "nalco": "142424", "stanox": "72209", "crs_code": null, "description": null, "tps_description": "ACTON LANE REC SDGS GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTNLRS", "nalco": "142427", "stanox": "72211", "crs_code": null, "description": null, "tps_description": "ACTON LANE RECEPTION SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTOEWS", "nalco": "300104", "stanox": "73235", "crs_code": null, "description": null, "tps_description": "ACTON YARD EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTOGBR", "nalco": "300010", "stanox": "73248", "crs_code": null, "description": null, "tps_description": "ACTON YARD GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTOLHS", "nalco": "300060", "stanox": "73249", "crs_code": null, "description": null, "tps_description": "ACTON LOCO HOLDING SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTONFY", "nalco": "300111", "stanox": "73238", "crs_code": null, "description": null, "tps_description": "ACTON FOSTER YEOMAN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTONML", "nalco": "300000", "stanox": "73240", "crs_code": "AML", "description": "ACTON MAIN LINE", "tps_description": "ACTON MAIN LINE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTONQU", "nalco": "300105", "stanox": "73252", "crs_code": null, "description": null, "tps_description": "ACTON QUATTRO"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTONTC", "nalco": "300100", "stanox": "73250", "crs_code": "XAX", "description": null, "tps_description": "ACTON T.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTONTN", "nalco": "050000", "stanox": null, "crs_code": "ZAT", "description": "ACTON TOWN UND", "tps_description": "ACTON TOWN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTONW", "nalco": "300058", "stanox": "73251", "crs_code": null, "description": null, "tps_description": "ACTON WEST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACTRNED", "nalco": "863280", "stanox": "01087", "crs_code": null, "description": null, "tps_description": "ACHTERNEED"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACWL105", "nalco": "140405", "stanox": "72266", "crs_code": null, "description": null, "tps_description": "ACTON WELLS SIGNAL AW105"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ACWLJN", "nalco": "140402", "stanox": "72251", "crs_code": null, "description": null, "tps_description": "ACTON WELLS JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADERLYP", "nalco": "103600", "stanox": "65614", "crs_code": "ADD", "description": "ADDERLEY PARK", "tps_description": "ADDERLEY PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADIEWEL", "nalco": "931000", "stanox": "04090", "crs_code": "ADW", "description": "ADDIEWELL", "tps_description": "ADDIEWELL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADISHAM", "nalco": "516000", "stanox": "89514", "crs_code": "ADM", "description": "ADISHAM", "tps_description": "ADISHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADLC", "nalco": "293900", "stanox": "32575", "crs_code": "ADC", "description": "ADLINGTON CHES", "tps_description": "ADLINGTON (CHESHIRE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADLESTJ", "nalco": "555060", "stanox": "86010", "crs_code": null, "description": null, "tps_description": "ADDLESTONE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADLESTN", "nalco": "555000", "stanox": "86011", "crs_code": "ASN", "description": "ADDLESTONE", "tps_description": "ADDLESTONE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADNL", "nalco": "264100", "stanox": "30321", "crs_code": "ADL", "description": "ADLINGTON LANCS", "tps_description": "ADLINGTON (LANCASHIRE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADRG438", "nalco": "121611", "stanox": "42306", "crs_code": null, "description": null, "tps_description": "ALDRIDGE SIGNAL WR1438"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADRG439", "nalco": "121610", "stanox": "65562", "crs_code": null, "description": null, "tps_description": "ALDRIDGE SIGNAL WR1439"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADSWDRD", "nalco": "277101", "stanox": "32561", "crs_code": null, "description": null, "tps_description": "ADSWOOD ROAD JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADWICK", "nalco": "835300", "stanox": "23118", "crs_code": "AWK", "description": "ADWICK", "tps_description": "ADWICK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ADWICKJ", "nalco": "835411", "stanox": "23120", "crs_code": null, "description": null, "tps_description": "ADWICK JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AGHTNPH", "nalco": "221500", "stanox": "36005", "crs_code": "AUG", "description": "AUGHTON PARK", "tps_description": "AUGHTON PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AIGBURT", "nalco": "225500", "stanox": "36086", "crs_code": "AIG", "description": "AIGBURTH", "tps_description": "AIGBURTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AINSDAL", "nalco": "235000", "stanox": "36062", "crs_code": "ANS", "description": "AINSDALE", "tps_description": "AINSDALE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AINT206", "nalco": "212502", "stanox": "36026", "crs_code": null, "description": null, "tps_description": "AINTREE SIGNAL 1206"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AINTREE", "nalco": "212500", "stanox": "36027", "crs_code": "AIN", "description": "AINTREE", "tps_description": "AINTREE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AINTSFJ", "nalco": "212501", "stanox": "36027", "crs_code": null, "description": null, "tps_description": "AINTREE SEFTON JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AIRBLES", "nalco": "969500", "stanox": "07476", "crs_code": "AIR", "description": "AIRBLES", "tps_description": "AIRBLES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AIRD754", "nalco": "975940", "stanox": "07325", "crs_code": null, "description": null, "tps_description": "AIRDRIE SIGNAL YS754"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AIRDCS", "nalco": "975950", "stanox": "07326", "crs_code": null, "description": null, "tps_description": "AIRDRIE C.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AIRDRIE", "nalco": "975900", "stanox": "07327", "crs_code": "ADR", "description": "AIRDRIE", "tps_description": "AIRDRIE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AIRP", "nalco": "884500", "stanox": "12401", "crs_code": "APN", "description": null, "tps_description": "AIRPORT (NEWCASTLE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AISGILL", "nalco": "210401", "stanox": "09438", "crs_code": null, "description": null, "tps_description": "AIS GILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AISHXO", "nalco": "355550", "stanox": "84060", "crs_code": null, "description": null, "tps_description": "AISH EMERGENCY CROSSOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBION", "nalco": "114000", "stanox": "65813", "crs_code": null, "description": null, "tps_description": "ALBION G.F."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBNFCL", "nalco": "513210", "stanox": null, "crs_code": null, "description": null, "tps_description": "ALBANY PARK-FOOTSCRAY LANE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBNHRC", "nalco": "513201", "stanox": null, "crs_code": null, "description": null, "tps_description": "ALBANY PARK HURST ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBNHV", "nalco": "513211", "stanox": null, "crs_code": null, "description": null, "tps_description": "ALBANY PARK-HRST RD/VAL AV"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBNYPK", "nalco": "513200", "stanox": "88462", "crs_code": "AYP", "description": "ALBANY PARK", "tps_description": "ALBANY PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBRGHT", "nalco": "461400", "stanox": "65033", "crs_code": "ALB", "description": "ALBRIGHTON", "tps_description": "ALBRIGHTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALBURGH", "nalco": "658600", "stanox": null, "crs_code": "ALG", "description": "ALDEBURGH", "tps_description": "ALDEBURGH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDB337", "nalco": "688115", "stanox": "50429", "crs_code": null, "description": null, "tps_description": "ALDERSBROOK SIGNAL 337/354"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDBUCS", "nalco": "688113", "stanox": "50430", "crs_code": "XAK", "description": null, "tps_description": "ALDERSBROOK UP C.H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDEDGE", "nalco": "276000", "stanox": "32581", "crs_code": "ALD", "description": "ALDERLEY EDGE", "tps_description": "ALDERLEY EDGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDEDNS", "nalco": "276001", "stanox": "32580", "crs_code": null, "description": null, "tps_description": "ALDERLEY EDGE DOWN SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDEUPS", "nalco": "276002", "stanox": "32582", "crs_code": null, "description": null, "tps_description": "ALDERLEY EDGE UP SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDGEST", "nalco": "050300", "stanox": "87123", "crs_code": "ZAE", "description": "ALDGATE EAST UND", "tps_description": "ALDGATE EAST LT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDGTLT", "nalco": "050200", "stanox": null, "crs_code": "ZAD", "description": "ALDGATE UND", "tps_description": "LONDON ALDGATE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDMCE", "nalco": "314562", "stanox": "74713", "crs_code": null, "description": null, "tps_description": "ALDERMASTON TIP ISU (CE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDMSPS", "nalco": "314513", "stanox": "74712", "crs_code": null, "description": null, "tps_description": "ALDERMASTON PADWORTH SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDMSTN", "nalco": "314500", "stanox": "74714", "crs_code": "AMT", "description": "ALDERMASTON", "tps_description": "ALDERMASTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDR371", "nalco": "562303", "stanox": "87038", "crs_code": null, "description": null, "tps_description": "ALDERSHOT SIGNAL WK1371"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDR378", "nalco": "562304", "stanox": "87039", "crs_code": null, "description": null, "tps_description": "ALDERSHOT SIGNAL WK1378"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDRSHT", "nalco": "562300", "stanox": "87031", "crs_code": "AHT", "description": "ALDERSHOT", "tps_description": "ALDERSHOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDRSJN", "nalco": "562363", "stanox": "87037", "crs_code": null, "description": null, "tps_description": "ALDERSHOT NORTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDRSJS", "nalco": "562364", "stanox": "87013", "crs_code": null, "description": null, "tps_description": "ALDERSHOT SOUTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDTON", "nalco": "528000", "stanox": "87985", "crs_code": "AGT", "description": "ALDRINGTON", "tps_description": "ALDRINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDW077", "nalco": "667001", "stanox": "24702", "crs_code": null, "description": null, "tps_description": "ALDWARKE JN S1077"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDW109", "nalco": "667013", "stanox": "24503", "crs_code": null, "description": null, "tps_description": "SHEFFIELD SIG S1092"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDW721", "nalco": "667018", "stanox": "24701", "crs_code": null, "description": null, "tps_description": "ROUNDWOOD CHORD SIG S721"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDW738", "nalco": "667019", "stanox": "24500", "crs_code": null, "description": null, "tps_description": "ALDWARKE JN SIG S738"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDWGBF", "nalco": "667020", "stanox": "24499", "crs_code": null, "description": null, "tps_description": "ALDWARKE UES GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDWLOS", "nalco": "667002", "stanox": "24703", "crs_code": null, "description": null, "tps_description": "ALDWARKE LIMIT OF SHUNT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDWNWS", "nalco": "667016", "stanox": "24501", "crs_code": null, "description": null, "tps_description": "ALDWARKE U.E.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDWRKJ", "nalco": "667015", "stanox": "24701", "crs_code": null, "description": null, "tps_description": "ALDWARKE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDWRML", "nalco": "667014", "stanox": "24405", "crs_code": null, "description": null, "tps_description": "ROUNDWOOD B.S.C. 11\" MILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALDWRS", "nalco": "667017", "stanox": "24502", "crs_code": null, "description": null, "tps_description": "ALDWARKE REPAIR SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALERTN", "nalco": "221400", "stanox": "36192", "crs_code": "ALE", "description": "ALLERTON", "tps_description": "LIVERPOOL SOUTH PW HL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALERTN4", "nalco": "221402", "stanox": "36196", "crs_code": null, "description": null, "tps_description": "LIVERPOOL S PW SIG WE1872"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALERTNJ", "nalco": "221401", "stanox": "36195", "crs_code": null, "description": null, "tps_description": "ALLERTON JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALERTNS", "nalco": "221600", "stanox": "36191", "crs_code": "XAL", "description": null, "tps_description": "ALLERTON DEPOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALEX476", "nalco": "602502", "stanox": "54104", "crs_code": null, "description": null, "tps_description": "ALEXANDRA PALACE SIG 476"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALEXNDP", "nalco": "602500", "stanox": "54103", "crs_code": "AAP", "description": "ALEXANDRA PALACE", "tps_description": "ALEXANDRA PALACE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALEXPSS", "nalco": "602512", "stanox": "54103", "crs_code": null, "description": null, "tps_description": "ALEXANDRA PALACE SAND SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALFREMD", "nalco": "180501", "stanox": null, "crs_code": "XYX", "description": "E MIDS DESIGNER", "tps_description": "E MIDS DESIGNER OUTLET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALFRETN", "nalco": "180500", "stanox": "56127", "crs_code": "ALF", "description": "ALFRETON", "tps_description": "ALFRETON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLENSW", "nalco": "752000", "stanox": "15702", "crs_code": "ALW", "description": "ALLENS WEST", "tps_description": "ALLENS WEST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLEURL", "nalco": "752010", "stanox": "15705", "crs_code": null, "description": null, "tps_description": "URLAY NOOK CROSSOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLGARC", "nalco": "521312", "stanox": "89312", "crs_code": null, "description": null, "tps_description": "ALLINGTON A.R.C. SDG."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLGFHH", "nalco": "521301", "stanox": "89308", "crs_code": null, "description": null, "tps_description": "ALLINGTON HANSON AGG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLGREV", "nalco": "521313", "stanox": "89314", "crs_code": null, "description": null, "tps_description": "ALLINGTON A.R.C. REVERSE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLOA", "nalco": "988300", "stanox": "03375", "crs_code": "ALO", "description": null, "tps_description": "ALLOA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALLOALP", "nalco": "910925", "stanox": "03373", "crs_code": null, "description": null, "tps_description": "ALLOA LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNESS", "nalco": "860500", "stanox": "01058", "crs_code": "ASS", "description": "ALNESS", "tps_description": "ALNESS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNGEJN", "nalco": "646929", "stanox": "44505", "crs_code": null, "description": null, "tps_description": "ALLINGTON EAST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNGJN", "nalco": "646925", "stanox": "44509", "crs_code": null, "description": null, "tps_description": "ALLINGTON WEST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNGNJN", "nalco": "646927", "stanox": "44507", "crs_code": null, "description": null, "tps_description": "ALLINGTON NORTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNMILL", "nalco": "778704", "stanox": "12111", "crs_code": null, "description": null, "tps_description": "LITTLE MILL LC"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNMOTH", "nalco": "778700", "stanox": "12112", "crs_code": "ALM", "description": "ALNMOUTH", "tps_description": "ALNMOUTH FOR ALNWICK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALNMUES", "nalco": "778701", "stanox": "12125", "crs_code": null, "description": null, "tps_description": "ALNMOUTH UP ENG SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALRESFD", "nalco": "684700", "stanox": "50027", "crs_code": "ALR", "description": "ALRESFORD ESSEX", "tps_description": "ALRESFORD (ESSEX)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALRSBUS", "nalco": "592466", "stanox": null, "crs_code": null, "description": null, "tps_description": "ALRESFORD (SWAN)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALRSFRD", "nalco": "658800", "stanox": "87018", "crs_code": "ARF", "description": "ALRESFORD", "tps_description": "ALRESFORD (MID HANTS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALRWAS", "nalco": "129270", "stanox": "66040", "crs_code": null, "description": null, "tps_description": "ALREWAS L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSAEJN", "nalco": "122302", "stanox": "42412", "crs_code": null, "description": null, "tps_description": "ALSAGER EAST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSAGER", "nalco": "122300", "stanox": "42412", "crs_code": "ASG", "description": "ALSAGER", "tps_description": "ALSAGER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSAUDG", "nalco": "122301", "stanox": "42413", "crs_code": null, "description": null, "tps_description": "ALSAGER UP & DN GDS LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSCGF", "nalco": "440602", "stanox": "64705", "crs_code": null, "description": null, "tps_description": "ALLSCOTT GF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSCTSW", "nalco": "440601", "stanox": "64704", "crs_code": null, "description": null, "tps_description": "ALLSCOTT SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSCUPT", "nalco": "440603", "stanox": "64703", "crs_code": null, "description": null, "tps_description": "UPTON MAGNA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSHAM", "nalco": "519700", "stanox": "89515", "crs_code": "AYH", "description": "AYLESHAM", "tps_description": "AYLESHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALSTONS", "nalco": "470214", "stanox": "68077", "crs_code": "XCX", "description": null, "tps_description": "ALSTONE C. SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTFTJN", "nalco": "836311", "stanox": "17196", "crs_code": null, "description": null, "tps_description": "ALTOFTS JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTHORN", "nalco": "686900", "stanox": "50305", "crs_code": "ALN", "description": "ALTHORNE ESSEX", "tps_description": "ALTHORNE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTNBRC", "nalco": "860600", "stanox": "01010", "crs_code": "ABC", "description": "ALTNABREAC", "tps_description": "ALTNABREAC"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTNCCE", "nalco": "860660", "stanox": "01011", "crs_code": null, "description": null, "tps_description": "ALTNABREAC C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTOBUS", "nalco": "554402", "stanox": null, "crs_code": null, "description": null, "tps_description": "ALTON (HIGH STREET)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTON", "nalco": "554400", "stanox": "87021", "crs_code": "AON", "description": "ALTON", "tps_description": "ALTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTPE", "nalco": "653200", "stanox": "22075", "crs_code": "ALP", "description": "ALTHORPE HUMBER", "tps_description": "ALTHORPE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTRNHM", "nalco": "280600", "stanox": "37225", "crs_code": "ALT", "description": "ALTRINCHAM", "tps_description": "ALTRINCHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALTT", "nalco": "126900", "stanox": null, "crs_code": "ATW", "description": null, "tps_description": "ALTON TOWERS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALVCHRC", "nalco": "119800", "stanox": "66527", "crs_code": "ALV", "description": "ALVECHURCH", "tps_description": "ALVECHURCH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALVCRLP", "nalco": "094200", "stanox": null, "crs_code": "ARP", "description": null, "tps_description": "ALVECHURCH RED LION PUB"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALVES", "nalco": "860700", "stanox": "02004", "crs_code": null, "description": null, "tps_description": "ALVES JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALXANDR", "nalco": "986100", "stanox": "06123", "crs_code": "ALX", "description": "ALEXANDRIA", "tps_description": "ALEXANDRIA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALXNJTC", "nalco": "367757", "stanox": "76470", "crs_code": null, "description": null, "tps_description": "ALEXANDRA DOCK JN. T.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALXNLHS", "nalco": "367702", "stanox": "76474", "crs_code": null, "description": null, "tps_description": "ALEXANDRA DOCK JN YD LHS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALXNUDG", "nalco": "367759", "stanox": "76469", "crs_code": null, "description": null, "tps_description": "ALEXANDRA DOCKS UDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ALXPD", "nalco": "990500", "stanox": "06525", "crs_code": "AXP", "description": "ALEXANDRA PARADE", "tps_description": "ALEXANDRA PARADE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMBERGJ", "nalco": "167801", "stanox": "57110", "crs_code": "XAJ", "description": null, "tps_description": "AMBERGATE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMBERGT", "nalco": "167800", "stanox": "57013", "crs_code": "AMB", "description": "AMBERGATE", "tps_description": "AMBERGATE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMBEWIN", "nalco": "167803", "stanox": "57001", "crs_code": null, "description": null, "tps_description": "WINGFIELD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMBRIEU", "nalco": "080667", "stanox": "00780", "crs_code": null, "description": null, "tps_description": "AMBERIEU"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMERMWD", "nalco": "050601", "stanox": "70362", "crs_code": null, "description": null, "tps_description": "MANTLES WOOD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMERSHM", "nalco": "050600", "stanox": "70361", "crs_code": "AMR", "description": "AMERSHAM UND", "tps_description": "AMERSHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMIENS", "nalco": "081800", "stanox": null, "crs_code": "AMI", "description": null, "tps_description": "AMIENS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMLWCH", "nalco": "247000", "stanox": "40021", "crs_code": "AMW", "description": null, "tps_description": "AMLWCH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMLWOCT", "nalco": "247011", "stanox": "40021", "crs_code": null, "description": null, "tps_description": "AMLWCH ASSOCTD OCTEL SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMLY", "nalco": "525000", "stanox": "87957", "crs_code": "AMY", "description": "AMBERLEY", "tps_description": "AMBERLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMMANFD", "nalco": "423600", "stanox": "79064", "crs_code": "AMF", "description": "AMMANFORD", "tps_description": "AMMANFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG294", "nalco": "132355", "stanox": "68996", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL1294"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG459", "nalco": "132354", "stanox": "68997", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL9459"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG462", "nalco": "132353", "stanox": "68998", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL9462"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG485", "nalco": "132301", "stanox": "68994", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL5485"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG487", "nalco": "132352", "stanox": "68999", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL3487"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG488", "nalco": "132302", "stanox": "68995", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL5488"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNG490", "nalco": "132351", "stanox": "69002", "crs_code": null, "description": null, "tps_description": "AMINGTON JN SIG NL3490"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMNGTNJ", "nalco": "132350", "stanox": "69003", "crs_code": "XIM", "description": null, "tps_description": "AMINGTON JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMPFLD", "nalco": "394000", "stanox": null, "crs_code": "AMD", "description": null, "tps_description": "AMPFIELD (SCHOOL)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMPTNLS", "nalco": "153202", "stanox": "62200", "crs_code": null, "description": null, "tps_description": "AMPTHILL TUNNELS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMSTDAM", "nalco": "081500", "stanox": "00950", "crs_code": "AMS", "description": null, "tps_description": "AMSTERDAM C.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AMSTSCH", "nalco": "081702", "stanox": "00937", "crs_code": null, "description": null, "tps_description": "AMSTERDAM SCHIPHOL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANAT", "nalco": "882460", "stanox": "05994", "crs_code": null, "description": null, "tps_description": "ANNAT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANCAHON", "nalco": "635805", "stanox": "44102", "crs_code": null, "description": null, "tps_description": "HONINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANCASTR", "nalco": "635800", "stanox": "44101", "crs_code": "ANC", "description": "ANCASTER", "tps_description": "ANCASTER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANDO202", "nalco": "551002", "stanox": "86054", "crs_code": null, "description": null, "tps_description": "ANDOVER SHUNT SIG BE5202"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANDOKMR", "nalco": "551112", "stanox": "86073", "crs_code": null, "description": null, "tps_description": "ANDOVER SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANDOLSB", "nalco": "551003", "stanox": "86133", "crs_code": null, "description": null, "tps_description": "LUDGERSHALL BRNCH STP BRD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANDOVER", "nalco": "551000", "stanox": "86074", "crs_code": "ADV", "description": "ANDOVER", "tps_description": "ANDOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANDOYD", "nalco": "551001", "stanox": "86072", "crs_code": null, "description": null, "tps_description": "ANDOVER YARD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANDRSTN", "nalco": "996500", "stanox": "07253", "crs_code": "AND", "description": "ANDERSTON", "tps_description": "ANDERSTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANERLEY", "nalco": "539700", "stanox": "87644", "crs_code": "ANZ", "description": "ANERLEY", "tps_description": "ANERLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGMGF", "nalco": "526701", "stanox": "88010", "crs_code": null, "description": null, "tps_description": "ANGMERING GROUND FRAME"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGMRNG", "nalco": "526700", "stanox": "87998", "crs_code": "ANG", "description": "ANGMERING", "tps_description": "ANGMERING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGOLEM", "nalco": "874101", "stanox": null, "crs_code": null, "description": null, "tps_description": "ANGOULEME"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRFHH", "nalco": "520601", "stanox": "88507", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF FLHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRGBR", "nalco": "520602", "stanox": "88521", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRMAR", "nalco": "520621", "stanox": "88505", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF - MARCON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRNOR", "nalco": "520603", "stanox": "88534", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF SW METALS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRODB", "nalco": "520605", "stanox": "88546", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF DBC SW"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRSTB", "nalco": "520604", "stanox": "88533", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN STOP BOARD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRSTJ", "nalco": "520660", "stanox": "88510", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRSTW", "nalco": "520600", "stanox": "88501", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANGRTAR", "nalco": "520617", "stanox": "88502", "crs_code": null, "description": null, "tps_description": "ANGERSTEIN WHARF (TARMAC)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANNADRS", "nalco": "945102", "stanox": "09032", "crs_code": null, "description": null, "tps_description": "ANNAN DRS ISU"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANNAN", "nalco": "945100", "stanox": "09033", "crs_code": "ANN", "description": "ANNAN", "tps_description": "ANNAN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANNBANK", "nalco": "944700", "stanox": "08606", "crs_code": null, "description": null, "tps_description": "ANNBANK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANSDELL", "nalco": "266200", "stanox": "30037", "crs_code": "AFV", "description": "ANSDELL & FAIRHN", "tps_description": "ANSDELL & FAIRHAVEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANSL", "nalco": "997200", "stanox": "06222", "crs_code": "ANL", "description": "ANNIESLAND", "tps_description": "ANNIESLAND"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ANSTYXR", "nalco": "579863", "stanox": null, "crs_code": null, "description": null, "tps_description": "ANSTY CROSS ROADS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APBY", "nalco": "205200", "stanox": "09426", "crs_code": "APP", "description": "APPLEBY", "tps_description": "APPLEBY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APBYNE", "nalco": "205205", "stanox": "09427", "crs_code": null, "description": null, "tps_description": "APPLEBY NORTH EAST SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APDR", "nalco": "500300", "stanox": "89432", "crs_code": "APD", "description": "APPLEDORE", "tps_description": "APPLEDORE (KENT)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APERLYB", "nalco": "856200", "stanox": "17050", "crs_code": "APY", "description": "APPERLEY BRIDGE", "tps_description": "APPERLEY BRIDGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APERLYJ", "nalco": "856212", "stanox": "17053", "crs_code": null, "description": null, "tps_description": "APPERLEY JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APLHRSJ", "nalco": "652313", "stanox": "23102", "crs_code": null, "description": null, "tps_description": "APPLEHURST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APLYBDG", "nalco": "239600", "stanox": "35050", "crs_code": "APB", "description": "APPLEY BRIDGE", "tps_description": "APPLEY BRIDGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APLYBGW", "nalco": "239617", "stanox": "35051", "crs_code": null, "description": null, "tps_description": "APPLEY BRIDGE WIMPEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APPLEFD", "nalco": "310900", "stanox": "74340", "crs_code": "APF", "description": "APPLEFORD", "tps_description": "APPLEFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APPLEFS", "nalco": "310911", "stanox": "74341", "crs_code": null, "description": null, "tps_description": "APPLEFORD SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APPLEFX", "nalco": "310961", "stanox": "74340", "crs_code": null, "description": null, "tps_description": "APPLEFORD L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APPLEGB", "nalco": "310903", "stanox": "74338", "crs_code": null, "description": null, "tps_description": "APPLEFORD SDGS (GBRf)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APPLFHH", "nalco": "310901", "stanox": "74342", "crs_code": null, "description": null, "tps_description": "APPLEFORD FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "APSLEY", "nalco": "143000", "stanox": "71023", "crs_code": "APS", "description": "APSLEY", "tps_description": "APSLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARAS", "nalco": "080654", "stanox": "00743", "crs_code": null, "description": null, "tps_description": "ARRAS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARBRCVR", "nalco": "907910", "stanox": "03026", "crs_code": null, "description": null, "tps_description": "ARBROATH CROSSOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARBROTH", "nalco": "907900", "stanox": "03023", "crs_code": "ARB", "description": "ARBROATH", "tps_description": "ARBROATH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARBRUNS", "nalco": "907901", "stanox": "03027", "crs_code": null, "description": null, "tps_description": "ARBROATH UP NORTH SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARBRURS", "nalco": "907957", "stanox": "03024", "crs_code": null, "description": null, "tps_description": "ARBROATH U.R.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARBRUSS", "nalco": "907902", "stanox": "03028", "crs_code": null, "description": null, "tps_description": "ARBROATH UP SOUTH SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARCHAME", "nalco": "996310", "stanox": "06107", "crs_code": null, "description": null, "tps_description": "ARROCHAR & TARBET URS AMEC"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARCHRAT", "nalco": "996300", "stanox": "06101", "crs_code": "ART", "description": "ARROCHAR & TAR", "tps_description": "ARROCHAR & TARBET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARCHRCE", "nalco": "996305", "stanox": "06102", "crs_code": null, "description": null, "tps_description": "ARROCHAR & TARBET C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARCHTGF", "nalco": "996302", "stanox": "06100", "crs_code": null, "description": null, "tps_description": "ARROCHAR & TARBET GF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARCQGBF", "nalco": "210501", "stanox": "09511", "crs_code": null, "description": null, "tps_description": "ARCOW QUARRY GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARCQGF", "nalco": "210502", "stanox": "09512", "crs_code": null, "description": null, "tps_description": "ARCOW QUARRY GF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDEGH", "nalco": "685670", "stanox": "49295", "crs_code": null, "description": null, "tps_description": "ARDLEIGH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDGAGF", "nalco": "861301", "stanox": "01040", "crs_code": null, "description": null, "tps_description": "ARDGAY GF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDGAY", "nalco": "861300", "stanox": "01041", "crs_code": "ARD", "description": "ARDGAY", "tps_description": "ARDGAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDGAYC", "nalco": "861361", "stanox": "01042", "crs_code": null, "description": null, "tps_description": "ARDGAY C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDLGF", "nalco": "996201", "stanox": "06066", "crs_code": null, "description": null, "tps_description": "ARDLUI GROUND FRAME"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDLUCE", "nalco": "996260", "stanox": "06060", "crs_code": null, "description": null, "tps_description": "ARDLUI C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDLUI", "nalco": "996200", "stanox": "06059", "crs_code": "AUI", "description": "ARDLUI", "tps_description": "ARDLUI"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDNFHH", "nalco": "532101", "stanox": "87964", "crs_code": null, "description": null, "tps_description": "ARDINGLY HANSON AGGREGATES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDNGLP", "nalco": "532102", "stanox": "88022", "crs_code": null, "description": null, "tps_description": "ARDINGLY LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDNGLY", "nalco": "532100", "stanox": "87965", "crs_code": null, "description": null, "tps_description": "ARDINGLY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDRSDS", "nalco": "945574", "stanox": "08200", "crs_code": "XAT", "description": null, "tps_description": "ARDROSSAN E.M.U. SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDRSHB", "nalco": "945300", "stanox": "08208", "crs_code": "ADS", "description": "ARDROSSAN HBR", "tps_description": "ARDROSSAN HARBOUR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDRSSB", "nalco": "956900", "stanox": "08198", "crs_code": "ASB", "description": "ARDROSSAN S BCH", "tps_description": "ARDROSSAN SOUTH BEACH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDRSTN", "nalco": "945500", "stanox": "08204", "crs_code": "ADN", "description": "ARDROSSAN TOWN", "tps_description": "ARDROSSAN TOWN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDWCKJ", "nalco": "296001", "stanox": "32009", "crs_code": null, "description": null, "tps_description": "ARDWICK JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDWICK", "nalco": "296000", "stanox": "32045", "crs_code": "ADK", "description": "ARDWICK", "tps_description": "ARDWICK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDWKEJ", "nalco": "278300", "stanox": "32009", "crs_code": null, "description": null, "tps_description": "ARDWICK EAST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDWKEY", "nalco": "278301", "stanox": "32042", "crs_code": null, "description": null, "tps_description": "ARDWICK EAST YARD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARDWTMD", "nalco": "296002", "stanox": "32043", "crs_code": "XRK", "description": null, "tps_description": "ARDWICK T.M.D"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARGYLST", "nalco": "996100", "stanox": "07259", "crs_code": "AGS", "description": "ARGYLE STREET", "tps_description": "ARGYLE STREET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARISAIG", "nalco": "882100", "stanox": "06004", "crs_code": "ARG", "description": "ARISAIG", "tps_description": "ARISAIG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARISCE", "nalco": "882160", "stanox": "06003", "crs_code": null, "description": null, "tps_description": "ARISAIG C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKL021", "nalco": "968301", "stanox": "07151", "crs_code": null, "description": null, "tps_description": "ARKLESTON SIGNAL 6021"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKL023", "nalco": "968302", "stanox": "07157", "crs_code": null, "description": null, "tps_description": "ARKLESTON SIGNAL 6023"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKL025", "nalco": "968303", "stanox": "07158", "crs_code": null, "description": null, "tps_description": "ARKLESTON SIGNAL 6025"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKLSTE", "nalco": "968376", "stanox": "07149", "crs_code": null, "description": null, "tps_description": "ARKLESTON EAST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKLSTJ", "nalco": "968377", "stanox": "07147", "crs_code": null, "description": null, "tps_description": "ARKLESTON JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKLSTW", "nalco": "968375", "stanox": "07148", "crs_code": null, "description": null, "tps_description": "ARKLESTON WEST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKS814", "nalco": "641416", "stanox": "23226", "crs_code": null, "description": null, "tps_description": "ARKSEY D814"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKS815", "nalco": "641417", "stanox": "23227", "crs_code": null, "description": null, "tps_description": "ARKSEY SIGNAL D815"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKSEYL", "nalco": "641412", "stanox": "23225", "crs_code": null, "description": null, "tps_description": "ARKSEY LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARKW", "nalco": "048000", "stanox": null, "crs_code": "ARW", "description": null, "tps_description": "ARKLOW"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARLEY", "nalco": "192264", "stanox": null, "crs_code": null, "description": null, "tps_description": "ARLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARLON", "nalco": "081403", "stanox": "00865", "crs_code": null, "description": null, "tps_description": "ARLON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARLSCAD", "nalco": "617105", "stanox": "53205", "crs_code": null, "description": null, "tps_description": "CADWELL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARLSEY", "nalco": "617100", "stanox": "53201", "crs_code": "ARL", "description": "ARLESEY", "tps_description": "ARLESEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARMADLE", "nalco": "906700", "stanox": null, "crs_code": "ARA", "description": null, "tps_description": "ARMADALE (SKYE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARMDALE", "nalco": "099000", "stanox": "07324", "crs_code": "ARM", "description": "ARMADALE", "tps_description": "ARMADALE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARMITAG", "nalco": "129101", "stanox": "43335", "crs_code": null, "description": null, "tps_description": "ARMITAGE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARMLJCN", "nalco": "673305", "stanox": "17136", "crs_code": null, "description": null, "tps_description": "ARMLEY JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARMTHWT", "nalco": "205400", "stanox": "09415", "crs_code": "AWT", "description": "ARMATHWAITE", "tps_description": "ARMATHWAITE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARNSIDE", "nalco": "196300", "stanox": "11403", "crs_code": "ARN", "description": "ARNSIDE", "tps_description": "ARNSIDE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARPLEYJ", "nalco": "238300", "stanox": "35533", "crs_code": null, "description": null, "tps_description": "ARPLEY JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARPLEYS", "nalco": "238302", "stanox": "35550", "crs_code": null, "description": null, "tps_description": "ARPLEY SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARPLHOL", "nalco": "221063", "stanox": "35549", "crs_code": null, "description": null, "tps_description": "WARRINGTON ARPLEY (HOLE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARPLSHS", "nalco": "238301", "stanox": "35561", "crs_code": null, "description": null, "tps_description": "ARPLEY SIDINGS H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARPLYFA", "nalco": "238310", "stanox": "35546", "crs_code": null, "description": null, "tps_description": "WARRINGTON FUELLING APRON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARPNRD", "nalco": "238313", "stanox": "35557", "crs_code": null, "description": null, "tps_description": "WARRINGTON ARPLEY NC RDS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARRAM", "nalco": "804500", "stanox": "19019", "crs_code": "ARR", "description": "ARRAM", "tps_description": "ARRAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARUN50", "nalco": "525102", "stanox": "87895", "crs_code": null, "description": null, "tps_description": "ARUNDEL SHUNT SIG.50"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARUNDEL", "nalco": "525100", "stanox": "87958", "crs_code": "ARU", "description": "ARUNDEL", "tps_description": "ARUNDEL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARUNDLJ", "nalco": "526067", "stanox": "87959", "crs_code": "XXA", "description": null, "tps_description": "ARUNDEL JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ARUNLRD", "nalco": "094800", "stanox": null, "crs_code": "ARZ", "description": null, "tps_description": "ARUNDEL LONDON ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASBRDGE", "nalco": "286101", "stanox": "32518", "crs_code": null, "description": null, "tps_description": "ASH BRIDGE JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCO237", "nalco": "566609", "stanox": "87054", "crs_code": null, "description": null, "tps_description": "ASCOT SIGNAL BEF2237"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCO238", "nalco": "566610", "stanox": "87284", "crs_code": null, "description": null, "tps_description": "ASCOT SIGNAL BEF2238"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCO501", "nalco": "566605", "stanox": "87098", "crs_code": null, "description": null, "tps_description": "ASCOT SIGNAL F501"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCO504", "nalco": "566607", "stanox": "87095", "crs_code": null, "description": null, "tps_description": "ASCOT SIGNAL F504"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCO506", "nalco": "566608", "stanox": "87092", "crs_code": null, "description": null, "tps_description": "ASCOT SIGNAL F506"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCOT", "nalco": "566600", "stanox": "87103", "crs_code": "ACT", "description": "ASCOT BERKS", "tps_description": "ASCOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASCTUWD", "nalco": "300300", "stanox": "74463", "crs_code": "AUW", "description": "ASCOTT U WYCH", "tps_description": "ASCOTT-UNDER-WYCHWOOD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASFDMSX", "nalco": "566700", "stanox": "87117", "crs_code": "AFS", "description": "ASHFORD SURREY", "tps_description": "ASHFORD (MIDDLESEX)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASFIELD", "nalco": "995300", "stanox": "06245", "crs_code": "ASF", "description": "ASHFIELD", "tps_description": "ASHFIELD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASFRDBY", "nalco": "185130", "stanox": "59119", "crs_code": null, "description": null, "tps_description": "ASFORDBY COLLIERY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHB998", "nalco": "294106", "stanox": "32054", "crs_code": null, "description": null, "tps_description": "ASHBURYS SIGNAL 998"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBADL", "nalco": "294105", "stanox": "32053", "crs_code": null, "description": null, "tps_description": "ASHBURYS ARR & DEP LINE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBAWS", "nalco": "294165", "stanox": "32052", "crs_code": null, "description": null, "tps_description": "ARDWICK WEST SDGS (EWS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBEWS", "nalco": "294112", "stanox": "32051", "crs_code": null, "description": null, "tps_description": "ASHBURYS (DBC)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBFHH", "nalco": "294104", "stanox": "32049", "crs_code": null, "description": null, "tps_description": "ASHBURYS LAFARGE (FLHH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBGBR", "nalco": "294102", "stanox": "32046", "crs_code": null, "description": null, "tps_description": "ASHBURYS TARMAC GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBREJ", "nalco": "294101", "stanox": "32050", "crs_code": null, "description": null, "tps_description": "ASHBURYS EAST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBRSY", "nalco": "294160", "stanox": "32051", "crs_code": null, "description": null, "tps_description": "ASHBURYS S.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBRWJ", "nalco": "294103", "stanox": "32048", "crs_code": null, "description": null, "tps_description": "ASHBURYS W JN. (SIG AS998)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBRYS", "nalco": "294100", "stanox": "32050", "crs_code": "ABY", "description": "ASHBURYS", "tps_description": "ASHBURYS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHBUAS", "nalco": "294107", "stanox": "32057", "crs_code": null, "description": null, "tps_description": "ASHBURYS UP ARRIVAL SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHC453", "nalco": "470001", "stanox": "68074", "crs_code": null, "description": null, "tps_description": "ASHCHURCH SIGNAL G453"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHCGBF", "nalco": "470002", "stanox": "68070", "crs_code": null, "description": null, "tps_description": "ASHCHURCH MOD GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHCHRC", "nalco": "470000", "stanox": "68071", "crs_code": "ASC", "description": "ASHCHURCH", "tps_description": "ASHCHURCH FOR TEWKESBURY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHCMOD", "nalco": "470011", "stanox": "68073", "crs_code": null, "description": null, "tps_description": "ASHCHURCH MOD (ARMY)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHCWGF", "nalco": "470010", "stanox": "68075", "crs_code": null, "description": null, "tps_description": "ASHCHURCH WAR DEPT. G.F."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHCWTF", "nalco": "470012", "stanox": "68072", "crs_code": null, "description": null, "tps_description": "ASHCHURCH WAR DEPT G.F."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHD", "nalco": "534700", "stanox": "87683", "crs_code": "AHD", "description": "ASHTEAD", "tps_description": "ASHTEAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHF119", "nalco": "500426", "stanox": "89434", "crs_code": null, "description": null, "tps_description": "ASHFORD SIGNAL AD2119"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHF661", "nalco": "500422", "stanox": "89463", "crs_code": null, "description": null, "tps_description": "ASHFORD SIGNAL 661"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHF871", "nalco": "500421", "stanox": null, "crs_code": null, "description": null, "tps_description": "ASHFORD SIGNAL AD871"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHF878", "nalco": "500420", "stanox": null, "crs_code": null, "description": null, "tps_description": "ASHFORD SIGNAL AD878"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFAJN", "nalco": "500439", "stanox": "89438", "crs_code": null, "description": null, "tps_description": "ASHFORD A JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFCEJ", "nalco": "546602", "stanox": "89572", "crs_code": "XIE", "description": null, "tps_description": "ASHFORD EAST JN (CTRL)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFCR", "nalco": "500431", "stanox": "89422", "crs_code": null, "description": null, "tps_description": "ASHFORD CRANE DEPOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFCWJ", "nalco": "546601", "stanox": "89566", "crs_code": "XIW", "description": null, "tps_description": "ASHFORD WEST JN (CTRL)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFDNS", "nalco": "500232", "stanox": "89420", "crs_code": null, "description": null, "tps_description": "ASHFORD DOWN SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFDYW", "nalco": "520913", "stanox": "89421", "crs_code": null, "description": null, "tps_description": "ASHFORD DOWN YD WASHER RD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFEBS", "nalco": "500432", "stanox": "89419", "crs_code": null, "description": null, "tps_description": "ASHFORD EAST BERTHING SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFEJN", "nalco": "500436", "stanox": "89430", "crs_code": null, "description": null, "tps_description": "ASHFORD EAST JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFKCY", "nalco": "520901", "stanox": "89436", "crs_code": null, "description": null, "tps_description": "ASHFORD DN YD CNTB END"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFKDY", "nalco": "520912", "stanox": "89427", "crs_code": null, "description": null, "tps_description": "ASHFORD DOWN YARD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFKGR", "nalco": "500402", "stanox": "89425", "crs_code": null, "description": null, "tps_description": "ASHFORD MAIDSTONE LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFKI", "nalco": "546600", "stanox": "89428", "crs_code": "ASI", "description": "ASHFORD INTL", "tps_description": "ASHFORD INT (PLATS 3-4)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFKY", "nalco": "500400", "stanox": "89428", "crs_code": "AFK", "description": "ASHFORD KENT", "tps_description": "ASHFORD INTERNATIONAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFTMP", "nalco": "500427", "stanox": "89492", "crs_code": null, "description": null, "tps_description": "ASHFORD TAMPER SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFUPS", "nalco": "500265", "stanox": "89418", "crs_code": null, "description": null, "tps_description": "ASHFORD UP SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHFWJN", "nalco": "500456", "stanox": "89423", "crs_code": null, "description": null, "tps_description": "ASHFORD WEST JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHGTN", "nalco": "760800", "stanox": "12263", "crs_code": "ASL", "description": "ASHINGTON", "tps_description": "ASHINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHGTNJ", "nalco": "766664", "stanox": "12213", "crs_code": null, "description": null, "tps_description": "ASHINGTON JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHH", "nalco": "564100", "stanox": "87014", "crs_code": "ASH", "description": "ASH", "tps_description": "ASH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHH331", "nalco": "564102", "stanox": "87015", "crs_code": null, "description": null, "tps_description": "ASH SIGNAL GD 1331"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHIMGB", "nalco": "231601", "stanox": "35203", "crs_code": null, "description": null, "tps_description": "ASHTON IN MAKERFLD KS GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHIMKS", "nalco": "231612", "stanox": "35202", "crs_code": null, "description": null, "tps_description": "ASHTON IN MAKERFIELD K.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHIMSB", "nalco": "231600", "stanox": "35202", "crs_code": null, "description": null, "tps_description": "ASHTON IN M STOP BOARD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHJ335", "nalco": "324302", "stanox": "81829", "crs_code": null, "description": null, "tps_description": "ASHTON JN SIGNAL BL2192"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHJGAT", "nalco": "324300", "stanox": "81821", "crs_code": null, "description": null, "tps_description": "ASHTON GATE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHJN", "nalco": "324301", "stanox": "81823", "crs_code": null, "description": null, "tps_description": "ASHTON JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHJNCE", "nalco": "324360", "stanox": "81822", "crs_code": null, "description": "ASHTON GATE RCE", "tps_description": "ASHTON JUNCTION (CE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHLEY", "nalco": "285000", "stanox": "37223", "crs_code": "ASY", "description": "ASHLEY", "tps_description": "ASHLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHONUL", "nalco": "279000", "stanox": "32115", "crs_code": "AHN", "description": "ASHTON", "tps_description": "ASHTON-UNDER-LYNE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHTMNJ", "nalco": "279001", "stanox": "32117", "crs_code": null, "description": null, "tps_description": "ASHTON MOSS NORTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHUBUS", "nalco": "777100", "stanox": null, "crs_code": "ABF", "description": null, "tps_description": "ASHURST BALD FACE STAG P.H"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHUJN", "nalco": "539821", "stanox": "87765", "crs_code": null, "description": null, "tps_description": "ASHURST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHURST", "nalco": "539800", "stanox": "87763", "crs_code": "AHS", "description": "ASHURST KENT", "tps_description": "ASHURST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHV408", "nalco": "554707", "stanox": "87040", "crs_code": null, "description": null, "tps_description": "ASH VALE SIGNAL WK408"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHVALE", "nalco": "554700", "stanox": "87041", "crs_code": "AHV", "description": "ASH VALE", "tps_description": "ASH VALE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHWELC", "nalco": "608300", "stanox": "53011", "crs_code": "AWM", "description": "ASHWELL & MORDEN", "tps_description": "ASHWELL & MORDEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASHYDN", "nalco": "554800", "stanox": "81402", "crs_code": "ASD", "description": "ASHLEY DOWN", "tps_description": "ASHLEY DOWN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASKAM", "nalco": "195300", "stanox": "11225", "crs_code": "ASK", "description": "ASKAM", "tps_description": "ASKAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASKAM6", "nalco": "195301", "stanox": "11226", "crs_code": null, "description": null, "tps_description": "ASKAM SIGNAL AM6"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASKRNLC", "nalco": "831505", "stanox": "18103", "crs_code": null, "description": null, "tps_description": "NORTON LEVEL CROSSING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASLCKTN", "nalco": "623300", "stanox": "44517", "crs_code": "ALK", "description": "ASLOCKTON", "tps_description": "ASLOCKTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASLYBJN", "nalco": "259901", "stanox": "29181", "crs_code": null, "description": null, "tps_description": "ASTLEY BRIDGE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASPLEYG", "nalco": "138000", "stanox": "62051", "crs_code": "APG", "description": "ASPLEY GUISE", "tps_description": "ASPLEY GUISE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASPTBRA", "nalco": "209505", "stanox": "09226", "crs_code": null, "description": null, "tps_description": "BRAYTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASPTRIA", "nalco": "209500", "stanox": "10021", "crs_code": "ASP", "description": "ASPATRIA", "tps_description": "ASPATRIA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASTLEY", "nalco": "225701", "stanox": "31747", "crs_code": null, "description": null, "tps_description": "ASTLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASTO65", "nalco": "100401", "stanox": "65652", "crs_code": null, "description": null, "tps_description": "ASTON SIGNAL SB4619"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASTON", "nalco": "100400", "stanox": "65651", "crs_code": "AST", "description": "ASTON", "tps_description": "ASTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ASTOSTJ", "nalco": "100402", "stanox": "65650", "crs_code": null, "description": null, "tps_description": "ASTON SOUTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATADALE", "nalco": "860800", "stanox": "01076", "crs_code": "ATT", "description": "ATTADALE", "tps_description": "ATTADALE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATHERTN", "nalco": "258400", "stanox": "35139", "crs_code": "ATN", "description": "ATHERTON MANCHR", "tps_description": "ATHERTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATHH", "nalco": "081409", "stanox": "00841", "crs_code": null, "description": null, "tps_description": "ATH SNCB"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATHLNEY", "nalco": "347195", "stanox": "82307", "crs_code": null, "description": null, "tps_description": "ATHELNEY CROSSING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATHRSTN", "nalco": "107400", "stanox": "69009", "crs_code": "ATH", "description": "ATHERSTONE WARKS", "tps_description": "ATHERSTONE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATLB431", "nalco": "107727", "stanox": "69032", "crs_code": null, "description": null, "tps_description": "ATTLEBOROUGH JN SIG RN3431"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATLB533", "nalco": "107726", "stanox": "69031", "crs_code": null, "description": null, "tps_description": "ATTLEBOROUGH JN SIG RN9533"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATLBRJN", "nalco": "107711", "stanox": "69023", "crs_code": null, "description": null, "tps_description": "ATTLEBOROUGH SOUTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATLBRNJ", "nalco": "107701", "stanox": "69020", "crs_code": null, "description": null, "tps_description": "ATTLEBOROUGH NORTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATLBSHI", "nalco": "107710", "stanox": "69024", "crs_code": null, "description": null, "tps_description": "SHILTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATNBRO", "nalco": "162400", "stanox": "55202", "crs_code": "ATB", "description": "ATTENBOROUGH", "tps_description": "ATTENBOROUGH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATNBROJ", "nalco": "162401", "stanox": "55203", "crs_code": null, "description": null, "tps_description": "ATTENBOROUGH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTLBON", "nalco": "736700", "stanox": "48501", "crs_code": "ATL", "description": "ATTLEBOROUGH", "tps_description": "ATTLEBOROUGH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTRCLI", "nalco": "712000", "stanox": "25808", "crs_code": "ATE", "description": null, "tps_description": "ATTERCLIFFE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTREWS", "nalco": "667500", "stanox": "25623", "crs_code": null, "description": "ATTERCLIFFE FD", "tps_description": "ATTERCLIFFE SDGS EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTRFHH", "nalco": "667501", "stanox": "25622", "crs_code": null, "description": null, "tps_description": "ATTERCLIFFE SDGS FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTRGBR", "nalco": "667503", "stanox": "25516", "crs_code": null, "description": null, "tps_description": "ATTERCLIFFE SDGS GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTRMGS", "nalco": "667514", "stanox": "25624", "crs_code": null, "description": null, "tps_description": "ATTERCLIFFE M&G"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "ATTSTEM", "nalco": "667502", "stanox": "25621", "crs_code": null, "description": null, "tps_description": "ATTERCLIFFE STONE TEML D&C"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AUCHAR6", "nalco": "874502", "stanox": "03160", "crs_code": null, "description": null, "tps_description": "AUCHTERARDER SIG AR6"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AUCHTDR", "nalco": "874501", "stanox": "03151", "crs_code": null, "description": null, "tps_description": "AUCHTERARDER SB"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AUCHTER", "nalco": "874500", "stanox": "03152", "crs_code": null, "description": null, "tps_description": "AUCHTERARDER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AUDLEYE", "nalco": "701700", "stanox": "47321", "crs_code": "AUD", "description": "AUDLEY END", "tps_description": "AUDLEY END"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AULDGTH", "nalco": "949020", "stanox": "09016", "crs_code": null, "description": null, "tps_description": "AULDGIRTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AULNOYE", "nalco": "080657", "stanox": "00746", "crs_code": null, "description": null, "tps_description": "AULNOYE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVEBRED", "nalco": "333308", "stanox": null, "crs_code": "XAF", "description": null, "tps_description": "AVEBURY RED LION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIEA29", "nalco": "903003", "stanox": "01137", "crs_code": null, "description": null, "tps_description": "AVIEMORE SIGNAL HA313"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIEDRS", "nalco": "903001", "stanox": "01140", "crs_code": null, "description": null, "tps_description": "AVIEMORE DOWN REFUGE SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIEMRE", "nalco": "861000", "stanox": "01144", "crs_code": "AVM", "description": "AVIEMORE", "tps_description": "AVIEMORE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIEMRS", "nalco": "903000", "stanox": "01142", "crs_code": null, "description": null, "tps_description": "AVIEMORE (SPEYSIDE)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIESGB", "nalco": "903004", "stanox": "01149", "crs_code": null, "description": null, "tps_description": "AVIEMORE (SPEYSIDE) GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIEURS", "nalco": "903002", "stanox": "01141", "crs_code": null, "description": null, "tps_description": "AVIEMORE UP REFUGE SDG CE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIGCMT", "nalco": "873600", "stanox": "00783", "crs_code": "AVI", "description": null, "tps_description": "AVIGNON C M T"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVIGVIL", "nalco": "873601", "stanox": "00783", "crs_code": null, "description": null, "tps_description": "AVIGNON VILLE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVNCLFF", "nalco": "326500", "stanox": "82073", "crs_code": "AVF", "description": "AVONCLIFF", "tps_description": "AVONCLIFF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVON4", "nalco": "320008", "stanox": "81243", "crs_code": null, "description": null, "tps_description": "AVONMOUTH SIGNAL SA4"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONBEN", "nalco": "320014", "stanox": "81228", "crs_code": null, "description": null, "tps_description": "AVONMOUTH BENNETS SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONBFH", "nalco": "320018", "stanox": "81249", "crs_code": null, "description": null, "tps_description": "AVONMOUTH BENNETS SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONBGB", "nalco": "320020", "stanox": "81251", "crs_code": null, "description": null, "tps_description": "AVONMOUTH BENNETS GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONBHT", "nalco": "320010", "stanox": "81235", "crs_code": null, "description": null, "tps_description": "AVONMOUTH BBHT COAL SILOS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONCOL", "nalco": "320007", "stanox": "81234", "crs_code": null, "description": null, "tps_description": "AVONMOUTH COAL SILO(COLAS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONCT", "nalco": "320002", "stanox": "81231", "crs_code": null, "description": null, "tps_description": "AVONMOUTH CTR TERMAL EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONDKJ", "nalco": "320003", "stanox": "81240", "crs_code": null, "description": null, "tps_description": "AVONMOUTH DOCK JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONGBR", "nalco": "320009", "stanox": "81219", "crs_code": null, "description": null, "tps_description": "AVONMOUTH WEST WHARF GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONHAN", "nalco": "320006", "stanox": "81233", "crs_code": null, "description": null, "tps_description": "AVONMOUTH HANSONS SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONHFH", "nalco": "320019", "stanox": "81218", "crs_code": null, "description": null, "tps_description": "AVONMOUTH HANSON AGG. (FH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONHGB", "nalco": "320011", "stanox": "81244", "crs_code": null, "description": null, "tps_description": "AVONMOUTH HANSON SDG GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONILS", "nalco": "320017", "stanox": "81239", "crs_code": null, "description": null, "tps_description": "AVONMOUTH ENTERPRISE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONMCM", "nalco": "320026", "stanox": "81245", "crs_code": null, "description": null, "tps_description": "AVONMTH CHITTENING ESTATE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONMTH", "nalco": "320000", "stanox": "81240", "crs_code": "AVN", "description": "AVONMOUTH", "tps_description": "AVONMOUTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONNP2", "nalco": "320028", "stanox": "81238", "crs_code": null, "description": null, "tps_description": "AVONMOUTH NTL PWR SILO 2"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONNPT", "nalco": "320027", "stanox": "81237", "crs_code": null, "description": null, "tps_description": "AVONMOUTH NTL PWR SILO 1"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONRCK", "nalco": "320005", "stanox": "81242", "crs_code": null, "description": null, "tps_description": "AVONMOUTH ROCKINGHAM ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONWFH", "nalco": "320004", "stanox": "81227", "crs_code": null, "description": null, "tps_description": "AVONMOUTH WEST WARF (FHH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AVONWWF", "nalco": "320012", "stanox": "81229", "crs_code": null, "description": null, "tps_description": "AVONMOUTH NO. 5 WHARF EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AWRE", "nalco": "475670", "stanox": "76076", "crs_code": null, "description": null, "tps_description": "AWRE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AXMNSEJ", "nalco": "571401", "stanox": "83457", "crs_code": null, "description": null, "tps_description": "AXMINSTER EAST JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AXMNSSA", "nalco": "571412", "stanox": null, "crs_code": null, "description": null, "tps_description": "AXMINSTER STATION APPROACH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AXMNSTR", "nalco": "571400", "stanox": "83466", "crs_code": "AXM", "description": "AXMINSTER", "tps_description": "AXMINSTER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AXMNSTS", "nalco": "571411", "stanox": null, "crs_code": null, "description": null, "tps_description": "AXMINSTER STATION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AXMNSWJ", "nalco": "571402", "stanox": "83456", "crs_code": null, "description": null, "tps_description": "AXMINSTER WEST JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLESFD", "nalco": "516200", "stanox": "89309", "crs_code": "AYL", "description": "AYLESFORD", "tps_description": "AYLESFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLS302", "nalco": "149207", "stanox": "70349", "crs_code": null, "description": null, "tps_description": "AYLESBURY SIG ME302"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLS792", "nalco": "149204", "stanox": "70350", "crs_code": null, "description": null, "tps_description": "AYLESBURY SIG ME792"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSBCH", "nalco": "149206", "stanox": "70348", "crs_code": null, "description": null, "tps_description": "AYLESBURY BRANCH SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSBRS", "nalco": "149211", "stanox": "70354", "crs_code": null, "description": null, "tps_description": "AYLESBURY (SDGS 1-7)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSBRY", "nalco": "149200", "stanox": "70353", "crs_code": "AYS", "description": "AYLESBURY", "tps_description": "AYLESBURY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSCCD", "nalco": "149215", "stanox": "70352", "crs_code": null, "description": null, "tps_description": "AYLESBURY C.C.D."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSDMU", "nalco": "149212", "stanox": "70354", "crs_code": null, "description": null, "tps_description": "AYLESBURY D.M.U. DEPOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSNL", "nalco": "149201", "stanox": "70351", "crs_code": null, "description": null, "tps_description": "AYLESBURY NORTH LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSPWY", "nalco": "109000", "stanox": "70355", "crs_code": "AVP", "description": "AYLESBURY VALEPW", "tps_description": "AYLESBURY VALE PARKWAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSVJN", "nalco": "149203", "stanox": "70356", "crs_code": null, "description": null, "tps_description": "AYLESBURY VALE JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYLSWAD", "nalco": "149205", "stanox": "70343", "crs_code": null, "description": null, "tps_description": "WADDESDON MANOR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYNH501", "nalco": "450102", "stanox": "69443", "crs_code": null, "description": null, "tps_description": "AYNHO JN SIG BS501"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYNH502", "nalco": "450104", "stanox": "69444", "crs_code": null, "description": null, "tps_description": "AYNHO SIG BS5002"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYNHOJ", "nalco": "450100", "stanox": "69440", "crs_code": "XAN", "description": null, "tps_description": "AYNHO JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYNHPKJ", "nalco": "450101", "stanox": "69441", "crs_code": null, "description": null, "tps_description": "AYNHO PARK JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYNHUGL", "nalco": "450103", "stanox": "69442", "crs_code": null, "description": null, "tps_description": "AYNHO UP GOODS LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRR", "nalco": "946300", "stanox": "08618", "crs_code": "AYR", "description": "AYR", "tps_description": "AYR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRR335", "nalco": "946308", "stanox": "08604", "crs_code": null, "description": null, "tps_description": "AYR SIG. PA335"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRR853", "nalco": "946305", "stanox": "08617", "crs_code": null, "description": null, "tps_description": "AYR SIG. PA853"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRR859", "nalco": "946303", "stanox": "08616", "crs_code": null, "description": null, "tps_description": "AYR SIG 859"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRRABP", "nalco": "946113", "stanox": "08607", "crs_code": null, "description": null, "tps_description": "AYR HARBOUR A.B.P."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRRCSD", "nalco": "946364", "stanox": "08621", "crs_code": "XAR", "description": null, "tps_description": "AYR C.S.D."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRRFHH", "nalco": "946110", "stanox": "08608", "crs_code": null, "description": null, "tps_description": "AYR HARBOUR FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRRHBR", "nalco": "946100", "stanox": "08607", "crs_code": null, "description": null, "tps_description": "AYR HARBOUR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRRSTE", "nalco": "946362", "stanox": null, "crs_code": null, "description": null, "tps_description": "AYR S.& T.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYRRWRD", "nalco": "946381", "stanox": "08615", "crs_code": null, "description": null, "tps_description": "AYR W.R.D."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "AYSHMS", "nalco": "728800", "stanox": null, "crs_code": null, "description": null, "tps_description": "AYLSHAM SOUTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BABWTHL", "nalco": "651111", "stanox": "23490", "crs_code": null, "description": null, "tps_description": "BABWORTH LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BACHE", "nalco": "218700", "stanox": "38306", "crs_code": "BAC", "description": "BACHE", "tps_description": "BACHE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BADMTN", "nalco": "320950", "stanox": "81003", "crs_code": null, "description": null, "tps_description": "BADMINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGE", "nalco": "294500", "stanox": "32522", "crs_code": "BNA", "description": "BURNAGE", "tps_description": "BURNAGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGLYFJ", "nalco": "296701", "stanox": "32123", "crs_code": null, "description": null, "tps_description": "BAGULEY FOLD JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGSHOT", "nalco": "568100", "stanox": "87102", "crs_code": "BAG", "description": "BAGSHOT", "tps_description": "BAGSHOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGWDES", "nalco": "184103", "stanox": "58138", "crs_code": null, "description": null, "tps_description": "DESFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGWJRS", "nalco": "184101", "stanox": "58136", "crs_code": null, "description": null, "tps_description": "BAGWORTH JN REFUGE SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGWKM", "nalco": "184104", "stanox": "58140", "crs_code": null, "description": null, "tps_description": "KIRBY MUXLOE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAGWTHJ", "nalco": "184100", "stanox": "58135", "crs_code": null, "description": null, "tps_description": "BAGWORTH JCN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAILDON", "nalco": "855200", "stanox": "17038", "crs_code": "BLD", "description": "BAILDON", "tps_description": "BAILDON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAISIEU", "nalco": "080652", "stanox": "00738", "crs_code": null, "description": null, "tps_description": "BAISIEUX (SNCF/SNCB BRDR)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAKECH", "nalco": "202300", "stanox": null, "crs_code": null, "description": null, "tps_description": "CHATSWORTH HOUSE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAKEWEL", "nalco": "202100", "stanox": null, "crs_code": "BKZ", "description": null, "tps_description": "BAKEWELL SQUARE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALA", "nalco": "447800", "stanox": null, "crs_code": "BAZ", "description": "BALA", "tps_description": "BALA STRYD FAWR / HIGH ST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALCMTJ", "nalco": "549201", "stanox": "87927", "crs_code": null, "description": null, "tps_description": "BALCOMBE TUNNEL JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALCOMB", "nalco": "549200", "stanox": "87963", "crs_code": "BAB", "description": "BALCOMBE", "tps_description": "BALCOMBE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALD242", "nalco": "608403", "stanox": "53014", "crs_code": null, "description": null, "tps_description": "BALDOCK SIGNAL K242"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALDOCK", "nalco": "608400", "stanox": "53015", "crs_code": "BDK", "description": "BALDOCK", "tps_description": "BALDOCK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALHAM", "nalco": "539900", "stanox": "87222", "crs_code": "BAL", "description": "BALHAM", "tps_description": "BALHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALHJN", "nalco": "539961", "stanox": "87225", "crs_code": null, "description": null, "tps_description": "BALHAM JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALISTN", "nalco": "976300", "stanox": "07296", "crs_code": "BIO", "description": "BAILLIESTON", "tps_description": "BAILLIESTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALLOCH", "nalco": "986200", "stanox": "06121", "crs_code": "BHC", "description": "BALLOCH CENTRAL", "tps_description": "BALLOCH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALMOSS", "nalco": "901300", "stanox": "03040", "crs_code": "BSI", "description": "BALMOSSIE", "tps_description": "BALMOSSIE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BALSHWL", "nalco": "271003", "stanox": "30165", "crs_code": null, "description": null, "tps_description": "BALSHAW LANE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAMFDLP", "nalco": "282002", "stanox": "34019", "crs_code": null, "description": null, "tps_description": "BAMFORD UP LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAMFORD", "nalco": "282000", "stanox": "34011", "crs_code": "BAM", "description": "BAMFORD", "tps_description": "BAMFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANAVIE", "nalco": "883900", "stanox": "06013", "crs_code": "BNV", "description": "BANAVIE", "tps_description": "BANAVIE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANG37", "nalco": "247103", "stanox": "40032", "crs_code": null, "description": null, "tps_description": "BANGOR SIG.BR37"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANGB32", "nalco": "247102", "stanox": "40033", "crs_code": null, "description": null, "tps_description": "BANGOR SIG BR32"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANGOR", "nalco": "247100", "stanox": "40036", "crs_code": "BNG", "description": "BANGOR GWYNEDD", "tps_description": "BANGOR (GWYNEDD)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANGRCS", "nalco": "247113", "stanox": "40040", "crs_code": null, "description": null, "tps_description": "BANGOR C.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANGRTC", "nalco": "247112", "stanox": "40035", "crs_code": null, "description": null, "tps_description": "BANGOR TUNNEL CEMENT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANSBUS", "nalco": "534850", "stanox": null, "crs_code": null, "description": null, "tps_description": "BANSTEAD (FIRTREE ROAD)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BANSTED", "nalco": "534800", "stanox": "87677", "crs_code": "BAD", "description": "BANSTEAD", "tps_description": "BANSTEAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARA275", "nalco": "946601", "stanox": "08414", "crs_code": null, "description": null, "tps_description": "BARASSIE JN SIGNAL 275"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARACE", "nalco": "946664", "stanox": "08409", "crs_code": null, "description": null, "tps_description": "BARASSIE C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARADPL", "nalco": "946667", "stanox": "08410", "crs_code": null, "description": null, "tps_description": "BARASSIE JN D.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARAFHH", "nalco": "946610", "stanox": "08408", "crs_code": null, "description": null, "tps_description": "BARASSIE YARD FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARAGBR", "nalco": "946609", "stanox": "08407", "crs_code": null, "description": null, "tps_description": "BARASSIE YARD GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARASCP", "nalco": "948912", "stanox": "08501", "crs_code": null, "description": null, "tps_description": "SHEWALTON COUP C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARASIE", "nalco": "946600", "stanox": "08411", "crs_code": "BSS", "description": "BARASSIE", "tps_description": "BARASSIE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARASIJ", "nalco": "946662", "stanox": "08413", "crs_code": null, "description": null, "tps_description": "BARASSIE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARAUGL", "nalco": "946669", "stanox": "08412", "crs_code": null, "description": null, "tps_description": "BARASSIE JN U.G.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARAYRD", "nalco": "946602", "stanox": "08406", "crs_code": null, "description": null, "tps_description": "BARASSIE FLHH SDGS 3 & 4"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARCEMR", "nalco": "087601", "stanox": "00215", "crs_code": null, "description": null, "tps_description": "BARCELONA EL MORROT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARDFHH", "nalco": "183314", "stanox": "58114", "crs_code": null, "description": null, "tps_description": "BARDON HILL QUARRY FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARDGBR", "nalco": "183312", "stanox": "58112", "crs_code": null, "description": null, "tps_description": "BARDON HILL GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARDHBR", "nalco": "183311", "stanox": "58113", "crs_code": null, "description": null, "tps_description": "BARDON HILL B.R. SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARDHGF", "nalco": "183315", "stanox": "58115", "crs_code": null, "description": null, "tps_description": "BARDON HILL GROUND FRAME"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARDNHQ", "nalco": "183330", "stanox": "58111", "crs_code": null, "description": null, "tps_description": "BARDON HILL QUARRY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARDONH", "nalco": "183334", "stanox": "58109", "crs_code": null, "description": null, "tps_description": "BARDON HILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARELA", "nalco": "269000", "stanox": "11711", "crs_code": "BAR", "description": "BARE LANE", "tps_description": "BARE LANE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARELAJ", "nalco": "269001", "stanox": null, "crs_code": null, "description": null, "tps_description": "BARE LANE JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARGOED", "nalco": "401100", "stanox": "78351", "crs_code": "BGD", "description": "BARGOED", "tps_description": "BARGOED"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARGSDG", "nalco": "401170", "stanox": "78352", "crs_code": null, "description": null, "tps_description": "BARGOED VIADUCT SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARH379", "nalco": "734714", "stanox": "49017", "crs_code": null, "description": null, "tps_description": "BARHAM GROUND SIG C01379"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARHAM", "nalco": "734713", "stanox": "49018", "crs_code": null, "description": null, "tps_description": "BARHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARHFHH", "nalco": "734715", "stanox": "49019", "crs_code": null, "description": null, "tps_description": "BARHAM FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARK103", "nalco": "749207", "stanox": "51531", "crs_code": null, "description": null, "tps_description": "BARKING SIGNAL 1103"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARK104", "nalco": "749208", "stanox": "51531", "crs_code": null, "description": null, "tps_description": "BARKING SIGNAL 1104"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKG1P", "nalco": "749201", "stanox": "51531", "crs_code": null, "description": null, "tps_description": "BARKING NO 1 PLATFORM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKG21", "nalco": "749212", "stanox": null, "crs_code": null, "description": null, "tps_description": "BARKING SIGNAL BK 21"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKG7P", "nalco": "749211", "stanox": "51531", "crs_code": null, "description": null, "tps_description": "BARKING NO7 PLATFORM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKGLT", "nalco": "051400", "stanox": "51532", "crs_code": "ZKB", "description": "BARKING LT", "tps_description": "BARKING L.T."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKING", "nalco": "749200", "stanox": "51531", "crs_code": "BKG", "description": "BARKING", "tps_description": "BARKING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKNGJ", "nalco": "749209", "stanox": "51530", "crs_code": null, "description": null, "tps_description": "BARKING STATION JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKRDN", "nalco": "133501", "stanox": "51536", "crs_code": null, "description": null, "tps_description": "BARKING RIVERSIDE DOWN JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKRIV", "nalco": "133500", "stanox": "51533", "crs_code": "BGV", "description": null, "tps_description": "BARKING RIVERSIDE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKRRJ", "nalco": "749210", "stanox": "51535", "crs_code": null, "description": null, "tps_description": "RIPPLE ROAD JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKRUP", "nalco": "133502", "stanox": "51537", "crs_code": null, "description": null, "tps_description": "BARKING RIVERSIDE UP JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARKUPJ", "nalco": "749202", "stanox": "51529", "crs_code": null, "description": null, "tps_description": "BARKING UPNEY JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARLSOP", "nalco": "986300", "stanox": null, "crs_code": "BPL", "description": null, "tps_description": "BARLASTON ORCHARD PLACE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARLSTN", "nalco": "127900", "stanox": "43306", "crs_code": "BRT", "description": "BARLASTON", "tps_description": "BARLASTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARMING", "nalco": "513300", "stanox": "89402", "crs_code": "BMG", "description": "BARMING", "tps_description": "BARMING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARN090", "nalco": "555101", "stanox": "87166", "crs_code": null, "description": null, "tps_description": "BARNES SIGNAL W1090"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARNES", "nalco": "555100", "stanox": "87149", "crs_code": "BNS", "description": "BARNES", "tps_description": "BARNES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARO54", "nalco": "195403", "stanox": "11232", "crs_code": null, "description": null, "tps_description": "BARROW-N-FRNS SIG 52/53/54"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROSHJ", "nalco": "195401", "stanox": "11259", "crs_code": null, "description": null, "tps_description": "SALTHOUSE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROW", "nalco": "195400", "stanox": "11231", "crs_code": "BIF", "description": "BARROW IN FURN", "tps_description": "BARROW-IN-FURNESS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROWCS", "nalco": "195477", "stanox": "11233", "crs_code": "XBF", "description": null, "tps_description": "BARROW C.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROWEW", "nalco": "195417", "stanox": "11247", "crs_code": null, "description": null, "tps_description": "BARROW DOCKS (ABP)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROWHS", "nalco": "195460", "stanox": "11231", "crs_code": null, "description": null, "tps_description": "BARROW L.I.P."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROWOS", "nalco": "190300", "stanox": "59009", "crs_code": "BWS", "description": "BARROW ON SOAR", "tps_description": "BARROW UPON SOAR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROWRD", "nalco": "195416", "stanox": "11243", "crs_code": null, "description": null, "tps_description": "BARROW MARINE TERMINAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAROWYD", "nalco": "195402", "stanox": "11249", "crs_code": null, "description": null, "tps_description": "BARROW-IN-FURNESS T.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARR283", "nalco": "380608", "stanox": "78819", "crs_code": null, "description": null, "tps_description": "BARRY SIGNAL CF7283"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRABP", "nalco": "380625", "stanox": "78802", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS ABP SHIPMENT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRB49", "nalco": "380606", "stanox": "78815", "crs_code": null, "description": null, "tps_description": "BARRY SIGNAL B49"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRBPC", "nalco": "380614", "stanox": "78804", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS ZEON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRCLR", "nalco": "380607", "stanox": "78718", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS COLAS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRDCG", "nalco": "380618", "stanox": "78809", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS DOW CHEMICALS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRDGL", "nalco": "380603", "stanox": "78899", "crs_code": null, "description": null, "tps_description": "BARRY DOWN GOODS LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRDNS", "nalco": "380621", "stanox": "78811", "crs_code": null, "description": null, "tps_description": "BARRY DKS ABP NONSHIPMENT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRDUN", "nalco": "380604", "stanox": "78807", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS DUNN BROS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARREWS", "nalco": "380601", "stanox": "78803", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS DBC"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRHEX", "nalco": "380615", "stanox": "78806", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS HEXION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRICR", "nalco": "380701", "stanox": "78818", "crs_code": null, "description": null, "tps_description": "BARRY ISLAND COLAS RAIL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRSMT", "nalco": "380602", "stanox": "78814", "crs_code": null, "description": null, "tps_description": "BARRY DOCKS SAMAT TERMINAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRY", "nalco": "380500", "stanox": "78810", "crs_code": "BRY", "description": "BARRY", "tps_description": "BARRY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRYDK", "nalco": "380600", "stanox": "78805", "crs_code": "BYD", "description": "BARRY DOCKS", "tps_description": "BARRY DOCKS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRYDS", "nalco": "380605", "stanox": "78118", "crs_code": null, "description": null, "tps_description": "BARRY DOWN SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRYIS", "nalco": "380700", "stanox": "78817", "crs_code": "BYI", "description": "BARRY ISLAND", "tps_description": "BARRY ISLAND"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARRYTR", "nalco": "380702", "stanox": "78816", "crs_code": null, "description": null, "tps_description": "BARRY TOURIST RAILWAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BARWHVN", "nalco": "621200", "stanox": "21004", "crs_code": "BAV", "description": "BARROW HAVEN", "tps_description": "BARROW HAVEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BASCSDG", "nalco": "445708", "stanox": "64123", "crs_code": null, "description": null, "tps_description": "BASCHURCH LC"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BASEL", "nalco": "087302", "stanox": "00506", "crs_code": null, "description": null, "tps_description": "BASEL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BASESGG", "nalco": "087301", "stanox": "00505", "crs_code": null, "description": null, "tps_description": "BASEL SBB GB GTI"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BASFORD", "nalco": "186400", "stanox": "55118", "crs_code": null, "description": null, "tps_description": "BASFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BASILDN", "nalco": "749400", "stanox": "51019", "crs_code": "BSO", "description": "BASILDON", "tps_description": "BASILDON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATABAL", "nalco": "509000", "stanox": "89349", "crs_code": "BBL", "description": "BAT & BALL", "tps_description": "BAT & BALL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATHBUS", "nalco": "327101", "stanox": null, "crs_code": "XDO", "description": null, "tps_description": "BATH BUS STATION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATHGSL", "nalco": "321812", "stanox": "81500", "crs_code": null, "description": null, "tps_description": "BATH GOODS LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATHSDG", "nalco": "327105", "stanox": "81506", "crs_code": null, "description": null, "tps_description": "BATH SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATHSPA", "nalco": "327100", "stanox": "81501", "crs_code": "BTH", "description": "BATH SPA", "tps_description": "BATH SPA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATLEY", "nalco": "848400", "stanox": "18437", "crs_code": "BTL", "description": "BATLEY", "tps_description": "BATLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATLYEJ", "nalco": "848401", "stanox": "18436", "crs_code": null, "description": null, "tps_description": "BATLEY EAST JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATR571", "nalco": "528804", "stanox": "87278", "crs_code": null, "description": null, "tps_description": "BATTERSEA REVRSIBLE GPL571"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATRPHS", "nalco": "528861", "stanox": "87239", "crs_code": null, "description": null, "tps_description": "BATTERSEA PIER C.H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATRSH", "nalco": "528866", "stanox": "87239", "crs_code": null, "description": null, "tps_description": "BATTERSEA PIER STAFF HALT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATRSPJ", "nalco": "528862", "stanox": "87199", "crs_code": null, "description": null, "tps_description": "BATTERSEA PIER JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATRSPK", "nalco": "542000", "stanox": "87203", "crs_code": "BAK", "description": "BATTERSEA PARK L", "tps_description": "BATTERSEA PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATRSYD", "nalco": "528800", "stanox": "87239", "crs_code": null, "description": null, "tps_description": "BATTERSEA LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATT2XO", "nalco": "521501", "stanox": "89385", "crs_code": null, "description": null, "tps_description": "BATTLE NO 2 XOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BATTLE", "nalco": "521500", "stanox": "89398", "crs_code": "BAT", "description": "BATTLE", "tps_description": "BATTLE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAYF891", "nalco": "600602", "stanox": "53304", "crs_code": null, "description": null, "tps_description": "PONSBOURNE TUNNEL SIG K891"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAYF894", "nalco": "600603", "stanox": "53306", "crs_code": null, "description": null, "tps_description": "PONSBOURNE TUNNEL SIG K894"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAYFORD", "nalco": "600600", "stanox": "53243", "crs_code": "BAY", "description": "BAYFORD", "tps_description": "BAYFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BAYHORS", "nalco": "268504", "stanox": "11725", "crs_code": null, "description": null, "tps_description": "BAY HORSE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BBGHGL", "nalco": "275301", "stanox": "30106", "crs_code": null, "description": null, "tps_description": "BARTON & BROUGHTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCHBKFM", "nalco": "501610", "stanox": "89415", "crs_code": null, "description": null, "tps_description": "BEECHBROOK FARM LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCHGRV", "nalco": "390700", "stanox": "78387", "crs_code": "BCG", "description": "BIRCHGROVE", "tps_description": "BIRCHGROVE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKFOOT", "nalco": "192164", "stanox": null, "crs_code": null, "description": null, "tps_description": "BECKFOOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKJN", "nalco": "503380", "stanox": "89521", "crs_code": "XUK", "description": null, "tps_description": "BUCKLAND JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKLWCS", "nalco": "262301", "stanox": null, "crs_code": "XBU", "description": null, "tps_description": "BUCKLEY WELLS CS(E.L.RLY)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKN167", "nalco": "504606", "stanox": "88556", "crs_code": null, "description": null, "tps_description": "BECKENHAM JN SIGNAL VS167"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKN607", "nalco": "504604", "stanox": "88316", "crs_code": null, "description": null, "tps_description": "BECKENHAM JN SIGNAL VS607"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKNBUS", "nalco": "504667", "stanox": null, "crs_code": null, "description": null, "tps_description": "BECKENHAM JN (UP SIDE-BUS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKNDSG", "nalco": "504603", "stanox": null, "crs_code": null, "description": null, "tps_description": "BECKENHAM DOWN SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKNHMH", "nalco": "507600", "stanox": "88472", "crs_code": "BEC", "description": "BECKENHAM HILL", "tps_description": "BECKENHAM HILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKNHMJ", "nalco": "504600", "stanox": "88315", "crs_code": "BKJ", "description": "BECKENHAM JCN", "tps_description": "BECKENHAM JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKNMJC", "nalco": "504666", "stanox": "88315", "crs_code": null, "description": null, "tps_description": "BECKENHAM JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKNSPR", "nalco": "504605", "stanox": "88543", "crs_code": null, "description": null, "tps_description": "BECKENHAM SPUR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKW978", "nalco": "562508", "stanox": "86905", "crs_code": null, "description": null, "tps_description": "BLACKWATER SIGNAL BEF2978"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKW979", "nalco": "562510", "stanox": "86910", "crs_code": null, "description": null, "tps_description": "BLACKWATER SIGNAL BEF2979"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKW980", "nalco": "562507", "stanox": "86906", "crs_code": null, "description": null, "tps_description": "BLACKWATER SIGNAL BEF2980"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKWATR", "nalco": "562500", "stanox": "87009", "crs_code": "BAW", "description": "BLACKWATER", "tps_description": "BLACKWATER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCKY", "nalco": "242200", "stanox": "41019", "crs_code": "BCK", "description": "BUCKLEY", "tps_description": "BUCKLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCNGNOS", "nalco": "516300", "stanox": "89479", "crs_code": "BCH", "description": "BIRCHINGTON ON S", "tps_description": "BIRCHINGTON-ON-SEA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCNSFLD", "nalco": "304700", "stanox": "73502", "crs_code": "BCF", "description": "BEACONSFIELD", "tps_description": "BEACONSFIELD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCNSWHI", "nalco": "304704", "stanox": "73504", "crs_code": null, "description": null, "tps_description": "WHITEHOUSE TUNNEL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST024", "nalco": "310410", "stanox": "74566", "crs_code": null, "description": null, "tps_description": "BICESTER SIG OB9024"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST032", "nalco": "310407", "stanox": "74563", "crs_code": null, "description": null, "tps_description": "BICESTER SIG ME2032"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST189", "nalco": "304805", "stanox": "69507", "crs_code": null, "description": null, "tps_description": "BICESTER NTH SIG 189"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST192", "nalco": "304806", "stanox": "69509", "crs_code": null, "description": null, "tps_description": "BICESTER NTH SIG 192"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST196", "nalco": "310401", "stanox": "69503", "crs_code": null, "description": null, "tps_description": "BICESTER SIGNAL ME2034"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST210", "nalco": "310417", "stanox": "74567", "crs_code": null, "description": null, "tps_description": "BICESTER SIG ME210"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST792", "nalco": "310408", "stanox": "74564", "crs_code": null, "description": null, "tps_description": "BICESTER SIG OB1792"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCST794", "nalco": "310409", "stanox": "74565", "crs_code": null, "description": null, "tps_description": "BICESTER SIG OB1794"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTARD", "nalco": "304802", "stanox": "69450", "crs_code": null, "description": null, "tps_description": "ARDLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTBLA", "nalco": "304803", "stanox": "69504", "crs_code": null, "description": null, "tps_description": "BLACKTHORNE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTBUS", "nalco": "310416", "stanox": null, "crs_code": "XEZ", "description": null, "tps_description": "BICESTER BURE PLACE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTCOD", "nalco": "310411", "stanox": "74554", "crs_code": null, "description": null, "tps_description": "BICESTER C.O.D."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTDEJ", "nalco": "310418", "stanox": "74556", "crs_code": null, "description": null, "tps_description": "BICESTER DEPOT EAST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTDRL", "nalco": "310403", "stanox": "74559", "crs_code": null, "description": null, "tps_description": "BICESTER DEPOT-GL-RR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTDWJ", "nalco": "310404", "stanox": "74560", "crs_code": null, "description": null, "tps_description": "BICESTER DEPOT WEST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTES", "nalco": "304811", "stanox": "69501", "crs_code": null, "description": null, "tps_description": "BICESTER ACE SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTGBF", "nalco": "304807", "stanox": "74549", "crs_code": null, "description": null, "tps_description": "BICESTER MOD GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTGF", "nalco": "310412", "stanox": "74553", "crs_code": null, "description": null, "tps_description": "BICESTER DEPOT SIG OB5009"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTGJN", "nalco": "310406", "stanox": "74562", "crs_code": "XGY", "description": null, "tps_description": "BICESTER GAVRAY JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTLRD", "nalco": "310415", "stanox": "74555", "crs_code": null, "description": null, "tps_description": "BICESTER LONDON RD L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTN", "nalco": "304800", "stanox": "69502", "crs_code": "BCS", "description": "BICESTER", "tps_description": "BICESTER NORTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTRTN", "nalco": "310400", "stanox": "74557", "crs_code": "BIT", "description": "BICESTER TOWN", "tps_description": "BICESTER VILLAGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTSJ", "nalco": "310405", "stanox": "74561", "crs_code": "XJV", "description": "BICESTER STH JN", "tps_description": "BICESTER SOUTH JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCSTUS", "nalco": "304804", "stanox": "69499", "crs_code": null, "description": null, "tps_description": "BICESTER NORTH TURNBACK SG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BCWD", "nalco": "156000", "stanox": "71036", "crs_code": "BWO", "description": "BRICKET WOOD", "tps_description": "BRICKET WOOD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDENJT", "nalco": "259903", "stanox": "31615", "crs_code": null, "description": null, "tps_description": "BURNDEN JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDHMNRD", "nalco": "553801", "stanox": null, "crs_code": null, "description": null, "tps_description": "BEDHAMPTON NEW ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDHMPTN", "nalco": "553800", "stanox": "86339", "crs_code": "BDH", "description": "BEDHAMPTON", "tps_description": "BEDHAMPTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDICK", "nalco": "904600", "stanox": null, "crs_code": "BDC", "description": null, "tps_description": "BRODICK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDLN715", "nalco": "766602", "stanox": "12264", "crs_code": null, "description": null, "tps_description": "BEDLINGTON SIGNAL BA7715"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDLNMHJ", "nalco": "766612", "stanox": "12238", "crs_code": null, "description": null, "tps_description": "MARCHEYS HOUSE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDLNSD", "nalco": "766601", "stanox": "12261", "crs_code": null, "description": null, "tps_description": "BEDLINGTON SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDLNTN", "nalco": "766600", "stanox": "12262", "crs_code": "BEJ", "description": "BEDLINGTON", "tps_description": "BEDLINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDLNTNS", "nalco": "766611", "stanox": "12241", "crs_code": null, "description": null, "tps_description": "BEDL'TON FURNACEWAY SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDLNTNX", "nalco": "766663", "stanox": "12236", "crs_code": null, "description": null, "tps_description": "BEDLINGTON NTH. L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDMNSTR", "nalco": "324500", "stanox": "81813", "crs_code": "BMT", "description": "BEDMINSTER", "tps_description": "BEDMINSTER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDST535", "nalco": "213607", "stanox": "38021", "crs_code": null, "description": null, "tps_description": "BIDSTON EAST JN SIG1535"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDST544", "nalco": "213605", "stanox": "38015", "crs_code": null, "description": null, "tps_description": "BIDSTON SIGNAL 1544"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDSTNDJ", "nalco": "213601", "stanox": "38019", "crs_code": null, "description": null, "tps_description": "BIDSTON DEE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDSTNEJ", "nalco": "213603", "stanox": "38014", "crs_code": null, "description": null, "tps_description": "BIDSTON EAST JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDSTON", "nalco": "213600", "stanox": "38012", "crs_code": "BID", "description": "BIDSTON", "tps_description": "BIDSTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDSTSDG", "nalco": "213606", "stanox": "38013", "crs_code": null, "description": null, "tps_description": "BIDSTON SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BDWTHMS", "nalco": "116511", "stanox": "69104", "crs_code": null, "description": null, "tps_description": "BEDWORTH MURCO SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAL", "nalco": "778900", "stanox": "12105", "crs_code": null, "description": null, "tps_description": "BEAL L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAL134", "nalco": "778901", "stanox": "12103", "crs_code": null, "description": null, "tps_description": "BEAL CROSSOVERS TW134"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAL136", "nalco": "778902", "stanox": "12101", "crs_code": null, "description": null, "tps_description": "BEAL CROSSOVERS TW136"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEALSMA", "nalco": "778905", "stanox": "12108", "crs_code": null, "description": null, "tps_description": "SMEAFIELD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAMMLJ", "nalco": "795315", "stanox": "15628", "crs_code": null, "description": null, "tps_description": "BEAM MILL JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEARLEY", "nalco": "242000", "stanox": "66454", "crs_code": "BER", "description": "BEARLEY", "tps_description": "BEARLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEARLYJ", "nalco": "242001", "stanox": "66453", "crs_code": null, "description": null, "tps_description": "BEARLEY JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEASDAL", "nalco": "882200", "stanox": "06005", "crs_code": "BSL", "description": "BEASDALE", "tps_description": "BEASDALE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAT716", "nalco": "960101", "stanox": "08011", "crs_code": null, "description": null, "tps_description": "BEATTOCK SIG MC716"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAT725", "nalco": "960103", "stanox": "07999", "crs_code": null, "description": null, "tps_description": "BEATTOCK SIG MC725"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAT729", "nalco": "960102", "stanox": "08014", "crs_code": null, "description": null, "tps_description": "BEATTOCK SIG MC729"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATCK", "nalco": "960100", "stanox": "07977", "crs_code": null, "description": null, "tps_description": "BEATTOCK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATCKS", "nalco": "960200", "stanox": "07975", "crs_code": null, "description": null, "tps_description": "BEATTOCK SUMMIT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATDNS", "nalco": "960220", "stanox": "07978", "crs_code": null, "description": null, "tps_description": "BEATTOCK DOWN SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATDPL", "nalco": "960163", "stanox": "07995", "crs_code": null, "description": null, "tps_description": "BEATTOCK D.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATSDL", "nalco": "960263", "stanox": "07974", "crs_code": null, "description": null, "tps_description": "BEATTOCK SUMMIT D.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATSUL", "nalco": "960265", "stanox": "07973", "crs_code": null, "description": null, "tps_description": "BEATTOCK SUMMIT U.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATUPL", "nalco": "960165", "stanox": "07976", "crs_code": null, "description": null, "tps_description": "BEATTOCK U.P.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATUPS", "nalco": "960210", "stanox": "07996", "crs_code": null, "description": null, "tps_description": "BEATTOCK UP SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEATUSS", "nalco": "960212", "stanox": "07987", "crs_code": null, "description": null, "tps_description": "BEATTOCK UP SUMMIT SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEAULY", "nalco": "887700", "stanox": "01089", "crs_code": "BEL", "description": "BEAULY", "tps_description": "BEAULY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEBNGTN", "nalco": "218800", "stanox": "38208", "crs_code": "BEB", "description": "BEBINGTON", "tps_description": "BEBINGTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BECCLES", "nalco": "725800", "stanox": "49103", "crs_code": "BCC", "description": "BECCLES", "tps_description": "BECCLES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BECKBPA", "nalco": "642612", "stanox": "23504", "crs_code": null, "description": null, "tps_description": "WALKERINGHAM B.P.A."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BECKGHM", "nalco": "642900", "stanox": "23507", "crs_code": null, "description": null, "tps_description": "BECKINGHAM LOOP"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BECKHAX", "nalco": "642620", "stanox": "23503", "crs_code": null, "description": null, "tps_description": "HAXEY & EPWORTH CROSSOVER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BECNTRE", "nalco": "051800", "stanox": null, "crs_code": "ZBZ", "description": "BECONTREE UND", "tps_description": "BECONTREE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDF603", "nalco": "151230", "stanox": "62010", "crs_code": null, "description": null, "tps_description": "BEDFORD SIGNAL 603"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDF642", "nalco": "151285", "stanox": "62023", "crs_code": null, "description": null, "tps_description": "BEDFORD SIGNAL WH642"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFBUS", "nalco": "151201", "stanox": null, "crs_code": "XDW", "description": null, "tps_description": "BEDFORD BUS STATION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFCW2", "nalco": "151208", "stanox": "62005", "crs_code": null, "description": null, "tps_description": "BEDFORD CAULDWELL SIG CW02"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDCD", "nalco": "151224", "stanox": "62015", "crs_code": null, "description": null, "tps_description": "BEDFORD CAULDWELL DEPOT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDCS", "nalco": "151202", "stanox": "62014", "crs_code": null, "description": null, "tps_description": "BEDFORD C S"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDJS", "nalco": "151002", "stanox": "62022", "crs_code": null, "description": null, "tps_description": "BEDFORD JOWETT SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDM", "nalco": "151200", "stanox": "62011", "crs_code": "BDM", "description": "BEDFORD MIDLAND", "tps_description": "BEDFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDN", "nalco": "151204", "stanox": "62008", "crs_code": null, "description": null, "tps_description": "BEDFORD NORTH JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDNS", "nalco": "151226", "stanox": "62009", "crs_code": null, "description": null, "tps_description": "BEDFORD NORTH SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDS", "nalco": "151206", "stanox": "62016", "crs_code": null, "description": null, "tps_description": "BEDFORD SOUTH JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFDWR", "nalco": "151229", "stanox": "62021", "crs_code": null, "description": null, "tps_description": "BEDFORD WASH ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFEGS", "nalco": "151205", "stanox": "62017", "crs_code": null, "description": null, "tps_description": "BEDFORD ENGINEERS SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDFMIL", "nalco": "151218", "stanox": "62198", "crs_code": null, "description": null, "tps_description": "MILLBROOK (DB CARGO)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDWGF", "nalco": "116512", "stanox": "69105", "crs_code": null, "description": null, "tps_description": "BEDWORTH GROUND FRAME"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDWPUM", "nalco": "116501", "stanox": "69109", "crs_code": null, "description": null, "tps_description": "BEDWORTH PUMA GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDWRTH", "nalco": "116500", "stanox": "69106", "crs_code": "BEH", "description": "BEDWORTH", "tps_description": "BEDWORTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDYN", "nalco": "307000", "stanox": "74816", "crs_code": "BDW", "description": "BEDWYN", "tps_description": "BEDWYN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEDYNRS", "nalco": "307001", "stanox": "74823", "crs_code": null, "description": null, "tps_description": "BEDWYN REVERSING SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHFHH", "nalco": "672405", "stanox": "25836", "crs_code": null, "description": null, "tps_description": "WESTTHORPE RUN ROUND (FHH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHT28", "nalco": "672401", "stanox": "25828", "crs_code": null, "description": null, "tps_description": "WESTHORPE (BEIGHTON) S1028"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHT29", "nalco": "672402", "stanox": "25829", "crs_code": null, "description": null, "tps_description": "WESTHORPE (BEIGHTON) S1029"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHT30", "nalco": "672403", "stanox": "25830", "crs_code": null, "description": null, "tps_description": "WESTHORPE (BEIGHTON) S1030"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHT33", "nalco": "672404", "stanox": "25832", "crs_code": null, "description": null, "tps_description": "WESTHORPE (BEIGHTON) S1033"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHT34", "nalco": "672406", "stanox": "25833", "crs_code": null, "description": null, "tps_description": "WESTHORPE (BEIGHTON) S1034"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHTJN", "nalco": "672412", "stanox": "25831", "crs_code": null, "description": null, "tps_description": "BEIGHTON JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHTSJ", "nalco": "672411", "stanox": "25825", "crs_code": null, "description": null, "tps_description": "BEIGHTON STATION JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEGHWES", "nalco": "672409", "stanox": "25835", "crs_code": null, "description": null, "tps_description": "WESTTHORPE RUN ROUND"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEKSBRN", "nalco": "519800", "stanox": "89513", "crs_code": "BKS", "description": "BEKESBOURNE", "tps_description": "BEKESBOURNE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELFBUS", "nalco": "658500", "stanox": null, "crs_code": "BFB", "description": "BELFORD BUS", "tps_description": "BELFORD BUS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELFDRS", "nalco": "779012", "stanox": "12107", "crs_code": null, "description": null, "tps_description": "BELFORD DOWN RECESS SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELFORD", "nalco": "779000", "stanox": "12106", "crs_code": null, "description": null, "tps_description": "BELFORD L.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELFTS", "nalco": "779001", "stanox": "12114", "crs_code": null, "description": null, "tps_description": "BELFORD TAMPER SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELINGS", "nalco": "722801", "stanox": "49125", "crs_code": null, "description": null, "tps_description": "BEALINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELM", "nalco": "535000", "stanox": "87675", "crs_code": "BLM", "description": "BELMONT SURREY", "tps_description": "BELMONT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELN688", "nalco": "506264", "stanox": null, "crs_code": null, "description": null, "tps_description": "BELLINGHAM SIGNAL VS688"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELNGHM", "nalco": "506200", "stanox": "88471", "crs_code": "BGM", "description": "BELLINGHAM", "tps_description": "BELLINGHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELNGMS", "nalco": "506201", "stanox": "88484", "crs_code": null, "description": null, "tps_description": "BELLINGHAM SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELPER", "nalco": "167900", "stanox": "57111", "crs_code": "BLP", "description": "BELPER", "tps_description": "BELPER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELTLC", "nalco": "946397", "stanox": "08620", "crs_code": null, "description": null, "tps_description": "BELMONT L.C. AYRSHIRE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELVEDR", "nalco": "509200", "stanox": "88602", "crs_code": "BVD", "description": "BELVEDERE", "tps_description": "BELVEDERE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BELWTRJ", "nalco": "625962", "stanox": "44221", "crs_code": null, "description": null, "tps_description": "BELLWATER JN. S.B."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEMPSPE", "nalco": "804705", "stanox": "19005", "crs_code": null, "description": null, "tps_description": "SPEETON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEMPTON", "nalco": "804700", "stanox": "19006", "crs_code": "BEM", "description": "BEMPTON", "tps_description": "BEMPTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENFLET", "nalco": "743900", "stanox": "51014", "crs_code": "BEF", "description": "BENFLEET", "tps_description": "BENFLEET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENHACE", "nalco": "973313", "stanox": "07437", "crs_code": null, "description": null, "tps_description": "BENHAR JN C.E."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENHARJ", "nalco": "973311", "stanox": "07435", "crs_code": "XJB", "description": null, "tps_description": "BENHAR JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENIFAY", "nalco": "087608", "stanox": "00232", "crs_code": null, "description": null, "tps_description": "BENIFAYO-ALMOSAFES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENTKIL", "nalco": "757705", "stanox": "12139", "crs_code": null, "description": null, "tps_description": "KILLINGWORTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENTMET", "nalco": "917000", "stanox": "12419", "crs_code": "BNO", "description": null, "tps_description": "BENTON (METRO)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENTON", "nalco": "757700", "stanox": "12255", "crs_code": null, "description": null, "tps_description": "BENTON NTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BENTONE", "nalco": "757701", "stanox": "12254", "crs_code": null, "description": null, "tps_description": "BENTON EAST JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEREALS", "nalco": "354900", "stanox": "84207", "crs_code": "BAS", "description": "BERE ALSTON", "tps_description": "BERE ALSTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEREFRS", "nalco": "355000", "stanox": "84205", "crs_code": "BFE", "description": "BERE FERRERS", "tps_description": "BERE FERRERS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERKHMD", "nalco": "139000", "stanox": "70421", "crs_code": "BKM", "description": "BERKHAMSTED", "tps_description": "BERKHAMSTED"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERMPRK", "nalco": "654300", "stanox": "69103", "crs_code": "BEP", "description": "BERMUDA PARK", "tps_description": "BERMUDA PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERRYB", "nalco": "843100", "stanox": "18488", "crs_code": "BBW", "description": "BERRY BROW", "tps_description": "BERRY BROW"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERTWLC", "nalco": "413202", "stanox": "79022", "crs_code": null, "description": null, "tps_description": "BERTWYN LEVEL CROSSING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERW362", "nalco": "532301", "stanox": "88245", "crs_code": null, "description": null, "tps_description": "BERWICK SIG 1362"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERWICK", "nalco": "532300", "stanox": "88246", "crs_code": "BRK", "description": "BERWICK", "tps_description": "BERWICK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BERYDNJ", "nalco": "897603", "stanox": "02069", "crs_code": null, "description": null, "tps_description": "BERRYDEN JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESCRLA", "nalco": "235100", "stanox": "35018", "crs_code": "BES", "description": "BESCAR LANE", "tps_description": "BESCAR LANE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESJGL", "nalco": "151001", "stanox": "62036", "crs_code": null, "description": null, "tps_description": "BEDFORD ST JOHNS G.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESJOHN", "nalco": "151000", "stanox": "62035", "crs_code": "BSJ", "description": "BEDFORD ST JOHNS", "tps_description": "BEDFORD ST JOHNS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESSCRJ", "nalco": "641716", "stanox": "23475", "crs_code": null, "description": null, "tps_description": "BESSACARR JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEST918", "nalco": "162508", "stanox": "55222", "crs_code": null, "description": null, "tps_description": "BEESTON SIG TN4918"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEST931", "nalco": "162511", "stanox": "55225", "crs_code": null, "description": null, "tps_description": "BEESTON SIG TN4931"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTFHH", "nalco": "162504", "stanox": "55218", "crs_code": null, "description": null, "tps_description": "BEESTON SIMS METALS FHH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTGBR", "nalco": "162507", "stanox": "55220", "crs_code": null, "description": null, "tps_description": "BEESTON SIMS METALS GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTHST", "nalco": "162510", "stanox": "55224", "crs_code": null, "description": null, "tps_description": "BEESTON HEADSHUNT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTNCS", "nalco": "162513", "stanox": "55211", "crs_code": null, "description": null, "tps_description": "BEESTON CEMENT SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTNMC", "nalco": "162515", "stanox": "55216", "crs_code": null, "description": null, "tps_description": "BEESTON SIMS MCINTYRE LTD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTNNJ", "nalco": "162501", "stanox": "55217", "crs_code": null, "description": null, "tps_description": "BEESTON NORTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTNSJ", "nalco": "162503", "stanox": "55213", "crs_code": null, "description": null, "tps_description": "BEESTON SOUTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTON", "nalco": "162500", "stanox": "55212", "crs_code": "BEE", "description": "BEESTON", "tps_description": "BEESTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTONG", "nalco": "162505", "stanox": "55210", "crs_code": null, "description": null, "tps_description": "BEESTON SIDINGS GBRF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTONS", "nalco": "162502", "stanox": "55215", "crs_code": null, "description": null, "tps_description": "BEESTON SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTRR", "nalco": "162509", "stanox": "55223", "crs_code": null, "description": null, "tps_description": "BEESTON RUN ROUND"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BESTTSB", "nalco": "124001", "stanox": "42113", "crs_code": null, "description": null, "tps_description": "BEESTON CASTLE & T. S. B."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BETLRSB", "nalco": "123966", "stanox": "42300", "crs_code": null, "description": null, "tps_description": "BETLEY ROAD SB"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BETSYCD", "nalco": "244900", "stanox": "40061", "crs_code": "BYC", "description": "BETWS Y COED", "tps_description": "BETWS-Y-COED"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BETTMBG", "nalco": "874700", "stanox": "00889", "crs_code": "BBR", "description": null, "tps_description": "BETTEMBOURG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEUL735", "nalco": "633401", "stanox": "50231", "crs_code": null, "description": null, "tps_description": "BEAULIEU PARK SIGNAL 735"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEULYPK", "nalco": "633400", "stanox": "50224", "crs_code": "BPA", "description": null, "tps_description": "BEAULIEU PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEVERLY", "nalco": "804800", "stanox": "19023", "crs_code": "BEV", "description": "BEVERLEY", "tps_description": "BEVERLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEWDLEY", "nalco": "457200", "stanox": null, "crs_code": "BEW", "description": "BEWDLEY SVR", "tps_description": "BEWDLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEXH14", "nalco": "521103", "stanox": "88267", "crs_code": null, "description": null, "tps_description": "BEXHILL SHUNT SIGNAL 1435"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEXHGF", "nalco": "521102", "stanox": "88268", "crs_code": null, "description": null, "tps_description": "BEXHILL GROUND FRAME"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEXHILL", "nalco": "521100", "stanox": "88275", "crs_code": "BEX", "description": "BEXHILL", "tps_description": "BEXHILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BEXLEY", "nalco": "509300", "stanox": "88463", "crs_code": "BXY", "description": "BEXLEY", "tps_description": "BEXLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGEDSLJ", "nalco": "401180", "stanox": "78350", "crs_code": null, "description": null, "tps_description": "BARGOED SINGLE LINE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGHD", "nalco": "897720", "stanox": "02003", "crs_code": null, "description": null, "tps_description": "BURGHEAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLAN", "nalco": "418600", "stanox": "79607", "crs_code": "BAJ", "description": "BAGLAN", "tps_description": "BAGLAN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLNBBP", "nalco": "416714", "stanox": "79611", "crs_code": null, "description": null, "tps_description": "BAGLAN BAY BP CHEML EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLNBC", "nalco": "416711", "stanox": "79613", "crs_code": null, "description": null, "tps_description": "BAGLAN BAY (COLAS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLNBPF", "nalco": "416715", "stanox": "79612", "crs_code": null, "description": null, "tps_description": "BAGLAN BAY BP CHEM FLIN HH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLNRPT", "nalco": "416716", "stanox": "79614", "crs_code": null, "description": null, "tps_description": "BAGLAN BAY RPT (COLAS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLWECC", "nalco": "350315", "stanox": "85402", "crs_code": null, "description": null, "tps_description": "BURNGULLOW E.C.C."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLWFHH", "nalco": "350320", "stanox": "85404", "crs_code": null, "description": null, "tps_description": "BURNGULLOW (FLHH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGLWJN", "nalco": "350300", "stanox": "85401", "crs_code": null, "description": null, "tps_description": "BURNGULLOW JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGOALAN", "nalco": "988900", "stanox": "03165", "crs_code": "BEA", "description": "BRIDGE OF ALLAN", "tps_description": "BRIDGE OF ALLAN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGRN", "nalco": "109600", "stanox": "66525", "crs_code": "BTG", "description": "BARNT GREEN", "tps_description": "BARNT GREEN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGRNSY6", "nalco": "109601", "stanox": "66528", "crs_code": null, "description": null, "tps_description": "BARNT GREEN SIGNAL SY6"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BGSDEJN", "nalco": "951710", "stanox": "08303", "crs_code": null, "description": null, "tps_description": "BOGSIDE JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAM190", "nalco": "451503", "stanox": "66407", "crs_code": null, "description": null, "tps_description": "B'HAM MOOR ST SIG WM190"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAM459", "nalco": "100602", "stanox": "66406", "crs_code": null, "description": null, "tps_description": "B'HAM SNOW HILL SIGNAL 459"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMAIR", "nalco": "121504", "stanox": null, "crs_code": "XFG", "description": null, "tps_description": "BIRMINGHAM AIRPORT (BUS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMINJ", "nalco": "121502", "stanox": "69214", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM INTER NORTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMINT", "nalco": "121500", "stanox": "69215", "crs_code": "BHI", "description": "BIRMINGHAM INTL", "tps_description": "BIRMINGHAM INTERNATIONAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMISJ", "nalco": "121501", "stanox": "69216", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM INTER SOUTH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMJEW", "nalco": "109700", "stanox": "65210", "crs_code": "JEQ", "description": "JEWELLRY QUARTER", "tps_description": "JEWELLERY QUARTER"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMMRS", "nalco": "451500", "stanox": "66411", "crs_code": "BMO", "description": "BIRMINGHAM M ST", "tps_description": "BIRMINGHAM MOOR STREET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMMS2", "nalco": "451502", "stanox": "66410", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM MOOR ST SDG 2"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMMSS", "nalco": "451501", "stanox": "66418", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM MOOR ST SDG 1"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMNBL", "nalco": "112708", "stanox": "65629", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM NEW ST BALLAST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMNEC", "nalco": "121503", "stanox": null, "crs_code": "XNE", "description": null, "tps_description": "BIRMINGHAM INT'L BUS STN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMNHS", "nalco": "112704", "stanox": "65630", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM NEW STREET H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMNWS", "nalco": "112700", "stanox": "65630", "crs_code": "BHM", "description": "BIRMINGHAM N ST", "tps_description": "BIRMINGHAM NEW STREET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMQHS", "nalco": "109701", "stanox": "65213", "crs_code": null, "description": null, "tps_description": "QUEEN'S HEAD SIGNAL SJ606"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMSHT", "nalco": "100601", "stanox": "66408", "crs_code": null, "description": null, "tps_description": "BIRMINGHAM SNOW HILL T/B S"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMSNH", "nalco": "100600", "stanox": "66409", "crs_code": "BSW", "description": "BHAM SNOW HILL", "tps_description": "BIRMINGHAM SNOW HILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHAMSYJ", "nalco": "110303", "stanox": "66327", "crs_code": null, "description": null, "tps_description": "DUDDESTON JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHILLPK", "nalco": "691300", "stanox": "51947", "crs_code": "BHK", "description": "BUSH HILL PARK", "tps_description": "BUSH HILL PARK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHLP", "nalco": "880534", "stanox": "03095", "crs_code": null, "description": null, "tps_description": "BARNHILL (PERTH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BHTN893", "nalco": "354025", "stanox": "85517", "crs_code": null, "description": null, "tps_description": "BUCKSHEAD TUNNEL SG CL5893"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BICK35", "nalco": "506302", "stanox": "88527", "crs_code": null, "description": null, "tps_description": "BICKLEY JNC SIGNAL AD35"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BICK626", "nalco": "506301", "stanox": "88532", "crs_code": null, "description": null, "tps_description": "BICKLEY SIGNAL VS626"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BICKLEY", "nalco": "506300", "stanox": "88478", "crs_code": "BKL", "description": "BICKLEY", "tps_description": "BICKLEY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BICKLYJ", "nalco": "506360", "stanox": "88479", "crs_code": "XLY", "description": null, "tps_description": "BICKLEY JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BIGL235", "nalco": "617005", "stanox": "45614", "crs_code": null, "description": null, "tps_description": "BIGGLESWADE SIG K235"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BIGLPL", "nalco": "617012", "stanox": "45612", "crs_code": null, "description": null, "tps_description": "BIGGLESWADE PLASMOR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BIGLSWD", "nalco": "617000", "stanox": "45611", "crs_code": "BIW", "description": "BIGGLESWADE", "tps_description": "BIGGLESWADE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BILBROK", "nalco": "461800", "stanox": "65035", "crs_code": "BBK", "description": "BILBROOK", "tps_description": "BILBROOK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BILE572", "nalco": "687103", "stanox": "50332", "crs_code": null, "description": null, "tps_description": "LIVERPOOL STREET SIG L572"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BILERCY", "nalco": "687100", "stanox": "50327", "crs_code": "BIC", "description": "BILLERICAY", "tps_description": "BILLERICAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BILS143", "nalco": "546402", "stanox": "87990", "crs_code": null, "description": null, "tps_description": "BILLINGSHURST SIGNAL T1430"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BILS862", "nalco": "546401", "stanox": "87934", "crs_code": null, "description": null, "tps_description": "BILLINGSHURST SIG T862"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BILSHST", "nalco": "546400", "stanox": "87951", "crs_code": "BIG", "description": "BILLINGSHURST", "tps_description": "BILLINGSHURST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BINGHAM", "nalco": "623500", "stanox": "55625", "crs_code": "BIN", "description": "BINGHAM", "tps_description": "BINGHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BIRCHWD", "nalco": "230400", "stanox": "36716", "crs_code": "BWD", "description": "BIRCHWOOD", "tps_description": "BIRCHWOOD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BIRKBCK", "nalco": "540100", "stanox": "88312", "crs_code": "BIK", "description": "BIRKBECK", "tps_description": "BIRKBECK"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BISHPBA", "nalco": "962011", "stanox": "07131", "crs_code": null, "description": null, "tps_description": "BISHOPTON BRIT. AEROSPACE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BISHPTN", "nalco": "962000", "stanox": "07132", "crs_code": "BPT", "description": "BISHOPTON SCLYDE", "tps_description": "BISHOPTON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BISLND", "nalco": "910700", "stanox": "03291", "crs_code": "BTS", "description": "BURNTISLAND", "tps_description": "BURNTISLAND"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BISLNDJ", "nalco": "910761", "stanox": "03291", "crs_code": null, "description": null, "tps_description": "BURNTISLAND JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BITERNE", "nalco": "594500", "stanox": "86216", "crs_code": "BTE", "description": "BITTERNE", "tps_description": "BITTERNE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKBY", "nalco": "640700", "stanox": "21403", "crs_code": null, "description": null, "tps_description": "BROCKLESBY JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKDLE", "nalco": "235200", "stanox": "36060", "crs_code": "BDL", "description": "BIRKDALE", "tps_description": "BIRKDALE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKDLSDG", "nalco": "235201", "stanox": "36059", "crs_code": null, "description": null, "tps_description": "BIRKDALE SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKHLS", "nalco": "842900", "stanox": "18492", "crs_code": "BHS", "description": "BROCKHOLES", "tps_description": "BROCKHOLES"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKNELL", "nalco": "418200", "stanox": "79097", "crs_code": "BUK", "description": "BUCKNELL", "tps_description": "BUCKNELL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKNH16", "nalco": "588602", "stanox": "86904", "crs_code": null, "description": null, "tps_description": "BROCKENHURST SIGNAL BH16"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKNH62", "nalco": "588604", "stanox": "86904", "crs_code": null, "description": null, "tps_description": "BROCKENHURST SIGNAL BH62"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKNHDS", "nalco": "588605", "stanox": "86903", "crs_code": null, "description": null, "tps_description": "BROCKENHURST DOWN SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKNHRST", "nalco": "588600", "stanox": "86901", "crs_code": "BCU", "description": "BROCKENHURST", "tps_description": "BROCKENHURST"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKNHUPS", "nalco": "588601", "stanox": "86902", "crs_code": null, "description": null, "tps_description": "BROCKENHURST UP SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BKSWELL", "nalco": "104500", "stanox": "69211", "crs_code": "BKW", "description": "BERKSWELL", "tps_description": "BERKSWELL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLACK13", "nalco": "471401", "stanox": "67011", "crs_code": null, "description": null, "tps_description": "BLACKWELL SIGNAL BA1613"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLACKWL", "nalco": "471400", "stanox": "67001", "crs_code": null, "description": null, "tps_description": "BLACKWELL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAE2GF", "nalco": "245007", "stanox": "40069", "crs_code": null, "description": null, "tps_description": "BLAENAU FFESTINIOG NO2 GF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAE4GF", "nalco": "245005", "stanox": "40068", "crs_code": null, "description": null, "tps_description": "BLAENAU FFESTINIOG NO3 GF"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAENAU", "nalco": "245000", "stanox": "40066", "crs_code": "BFF", "description": "BLAENAU FFEST", "tps_description": "BLAENAU FFESTINIOG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAGRRD", "nalco": "149401", "stanox": "70342", "crs_code": null, "description": null, "tps_description": "BLACKGROVE ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAIRHL", "nalco": "976000", "stanox": "06714", "crs_code": "BAI", "description": "BLAIRHILL", "tps_description": "BLAIRHILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAKEDN", "nalco": "457400", "stanox": "65938", "crs_code": "BKD", "description": "BLAKEDOWN", "tps_description": "BLAKEDOWN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLANTYR", "nalco": "971600", "stanox": "07486", "crs_code": "BLT", "description": "BLANTYRE", "tps_description": "BLANTYRE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAR34", "nalco": "875002", "stanox": null, "crs_code": null, "description": null, "tps_description": "BLAIR ATHOLL SIG 3-4"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLARATH", "nalco": "875000", "stanox": "03101", "crs_code": "BLA", "description": "BLAIR ATHOLL", "tps_description": "BLAIR ATHOLL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLARDS", "nalco": "875001", "stanox": "03099", "crs_code": null, "description": null, "tps_description": "BLAIR ATHOLL DOWN SIDINGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLAYDON", "nalco": "750300", "stanox": "13403", "crs_code": "BLO", "description": "BLAYDON", "tps_description": "BLAYDON"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLBGJN", "nalco": "570765", "stanox": "82207", "crs_code": null, "description": null, "tps_description": "BLATCHBRIDGE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCHSRD", "nalco": "740000", "stanox": "51555", "crs_code": "BHO", "description": "BLACKHORSE ROAD", "tps_description": "BLACKHORSE ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCKDRJ", "nalco": "273902", "stanox": "30040", "crs_code": null, "description": null, "tps_description": "DEVONSHIRE ROAD JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCKNCS", "nalco": "273901", "stanox": "30022", "crs_code": "XNS", "description": null, "tps_description": "BLACKPOOL NORTH CAR. M.D."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCKNHS", "nalco": "273912", "stanox": "30021", "crs_code": null, "description": null, "tps_description": "BLACKPOOL NORTH H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCKPB", "nalco": "273800", "stanox": "30034", "crs_code": "BPB", "description": "BLACKPOOL PLEASU", "tps_description": "BLACKPOOL PLEASURE BEACH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCKPLN", "nalco": "273900", "stanox": "30021", "crs_code": "BPN", "description": "BLACKPOOL NORTH", "tps_description": "BLACKPOOL NORTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCKS", "nalco": "274000", "stanox": "30033", "crs_code": "BPS", "description": "BLACKPOOL SOUTH", "tps_description": "BLACKPOOL SOUTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLCMJN", "nalco": "539822", "stanox": "87770", "crs_code": null, "description": null, "tps_description": "BLACKHAM JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLDHR31", "nalco": "354007", "stanox": "85531", "crs_code": null, "description": null, "tps_description": "CHACEWATER SIGNAL R31"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLEASBY", "nalco": "620400", "stanox": "55505", "crs_code": "BSB", "description": "BLEASBY", "tps_description": "BLEASBY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLEMOR", "nalco": "210601", "stanox": "09445", "crs_code": null, "description": null, "tps_description": "BLEA MOOR"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLEMUGL", "nalco": "210602", "stanox": "09446", "crs_code": null, "description": null, "tps_description": "BLEA MOOR U.G.L."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLENCWM", "nalco": "027800", "stanox": null, "crs_code": "BCW", "description": null, "tps_description": "BLAENCWM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLENHEM", "nalco": "657700", "stanox": null, "crs_code": "BHP", "description": null, "tps_description": "BLENHEIM PALACE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLF4408", "nalco": "511203", "stanox": "88384", "crs_code": null, "description": null, "tps_description": "BLACKFRIARS JN TVS4408"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFAIRS", "nalco": "046100", "stanox": null, "crs_code": "XBX", "description": "BELFAIRS BUS", "tps_description": "BELFAIRS BUS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFD", "nalco": "871560", "stanox": "03155", "crs_code": null, "description": null, "tps_description": "BLACKFORD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFDDCE", "nalco": "871559", "stanox": "03154", "crs_code": null, "description": null, "tps_description": "BLACKFORD DOWN SDG ISU CE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFDDRS", "nalco": "871563", "stanox": "03166", "crs_code": null, "description": null, "tps_description": "BLACKFORD F.T. (DRS)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFDFT", "nalco": "871561", "stanox": "03159", "crs_code": null, "description": null, "tps_description": "BLACKFORD FREIGHT TERMINAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFDSJ", "nalco": "871562", "stanox": "03164", "crs_code": null, "description": null, "tps_description": "BLACKFORD SOUTH JUNCTION"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFDUS", "nalco": "871558", "stanox": "03158", "crs_code": null, "description": null, "tps_description": "BLACKFORD UP SIDING"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFR", "nalco": "511200", "stanox": "87245", "crs_code": "BFR", "description": "BLACKFRIARS LDN", "tps_description": "LONDON BLACKFRIARS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFRJN", "nalco": "511202", "stanox": "88395", "crs_code": null, "description": null, "tps_description": "BLACKFRIARS JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFSGPO", "nalco": "909700", "stanox": null, "crs_code": "XBB", "description": null, "tps_description": "BELFAST G.P.O."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFSTCL", "nalco": "908400", "stanox": null, "crs_code": "BFC", "description": null, "tps_description": "BELFAST CENTRAL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFSTDQ", "nalco": "264600", "stanox": null, "crs_code": "BFQ", "description": null, "tps_description": "BELFAST DONEGALL QUAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFSTPT", "nalco": "379300", "stanox": null, "crs_code": "BFA", "description": "BELFAST PORT", "tps_description": "BELFAST PORT"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLFSTYR", "nalco": "908600", "stanox": null, "crs_code": null, "description": null, "tps_description": "BELFAST YORKGATE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLGR783", "nalco": "989562", "stanox": "06530", "crs_code": null, "description": null, "tps_description": "BELLGROVE SIG YS783"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLGR785", "nalco": "989561", "stanox": "06705", "crs_code": null, "description": null, "tps_description": "BELLGROVE SIG YS785"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLGRVE", "nalco": "989500", "stanox": "06701", "crs_code": "BLG", "description": "BELLGROVE", "tps_description": "BELLGROVE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLGRY", "nalco": "147000", "stanox": "07562", "crs_code": "BGY", "description": null, "tps_description": "BALGRAY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLHSJN", "nalco": "946393", "stanox": null, "crs_code": null, "description": null, "tps_description": "BLACKHOUSE JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLIEURD", "nalco": "589000", "stanox": "86896", "crs_code": "BEU", "description": "BEAULIEU ROAD", "tps_description": "BEAULIEU ROAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKB", "nalco": "273700", "stanox": "29150", "crs_code": "BBN", "description": "BLACKBURN", "tps_description": "BLACKBURN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKB444", "nalco": "273708", "stanox": "29149", "crs_code": null, "description": null, "tps_description": "BLACKBURN SIGNAL 444"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBBBJ", "nalco": "273701", "stanox": "29170", "crs_code": null, "description": null, "tps_description": "BLACKBURN BOLTON BRANCH JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBBFG", "nalco": "256611", "stanox": "29157", "crs_code": null, "description": null, "tps_description": "BLACKBURN GILBRAITHS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBBRS", "nalco": "273705", "stanox": "29152", "crs_code": null, "description": null, "tps_description": "BLACKBURN BOLTON ROAD SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBDJN", "nalco": "273702", "stanox": "29148", "crs_code": null, "description": null, "tps_description": "DAISYFIELD JN."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBELS", "nalco": "273710", "stanox": "29153", "crs_code": null, "description": null, "tps_description": "BLACKBURN EAST LANCS SDG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBKST", "nalco": "273711", "stanox": "29154", "crs_code": null, "description": null, "tps_description": "BLACKBURN KING STREET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBNBJ", "nalco": "273706", "stanox": "29155", "crs_code": null, "description": null, "tps_description": "BLACKBURN BOLTON JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBNHS", "nalco": "273704", "stanox": null, "crs_code": null, "description": null, "tps_description": "BLACKBURN H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBNTS", "nalco": "256601", "stanox": "29160", "crs_code": null, "description": null, "tps_description": "BLACKBURN TAYLOR STREET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKBSHS", "nalco": "273709", "stanox": "29151", "crs_code": null, "description": null, "tps_description": "BLACKBURN STATION H.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKHTH", "nalco": "509500", "stanox": "88416", "crs_code": "BKH", "description": "BLACKHEATH", "tps_description": "BLACKHEATH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKRDGE", "nalco": "099100", "stanox": "07328", "crs_code": "BKR", "description": "BLACKRIDGE", "tps_description": "BLACKRIDGE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLKST", "nalco": "117600", "stanox": "65343", "crs_code": "BKT", "description": "BLAKE STREET", "tps_description": "BLAKE STREET"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLLINUG", "nalco": "880121", "stanox": "03104", "crs_code": null, "description": null, "tps_description": "BALLINLUIG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLLVUE", "nalco": "278500", "stanox": "32061", "crs_code": "BLV", "description": "BELLE VUE", "tps_description": "BELLE VUE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNDLAC", "nalco": "212300", "stanox": "36068", "crs_code": "BLN", "description": "BLUNDELLSANDS", "tps_description": "BLUNDELLSANDS & CROSBY"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNGHM", "nalco": "791000", "stanox": "15039", "crs_code": "BIL", "description": "BILLINGHAM CLEVE", "tps_description": "BILLINGHAM"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNGHMJ", "nalco": "791011", "stanox": "15029", "crs_code": null, "description": null, "tps_description": "BILLINGHAM JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNGMAR", "nalco": "792433", "stanox": "15021", "crs_code": null, "description": null, "tps_description": "BILLINGHAM MARCROFT ENG."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNGRFS", "nalco": "792431", "stanox": "15022", "crs_code": null, "description": null, "tps_description": "BILLINGHAM RFS ENG"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNNBLP", "nalco": "858200", "stanox": "79501", "crs_code": null, "description": null, "tps_description": "BRYNTEG LOADING PAD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLNRHND", "nalco": "380800", "stanox": null, "crs_code": "BLZ", "description": null, "tps_description": "BLAENRHONDDA"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLOXN", "nalco": "101800", "stanox": "65517", "crs_code": "BWN", "description": "BLOXWICH NORTH", "tps_description": "BLOXWICH NORTH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLOXWCH", "nalco": "114100", "stanox": "65519", "crs_code": "BLX", "description": "BLOXWICH", "tps_description": "BLOXWICH"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLRD", "nalco": "273200", "stanox": "30221", "crs_code": "BLK", "description": "BLACKROD", "tps_description": "BLACKROD"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLRDJN", "nalco": "273202", "stanox": "30222", "crs_code": null, "description": null, "tps_description": "BLACKROD JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLRDSB", "nalco": "273201", "stanox": "30221", "crs_code": null, "description": null, "tps_description": "BLACKROD JN. S.B."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLSHL", "nalco": "971400", "stanox": "07429", "crs_code": "BLH", "description": "BELLSHILL", "tps_description": "BELLSHILL"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLSVCL", "nalco": "661412", "stanox": "27114", "crs_code": null, "description": null, "tps_description": "BOLSOVER COALITE"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLSVCW", "nalco": "661400", "stanox": "27113", "crs_code": null, "description": null, "tps_description": "BOLSOVER C&W EWS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLSVFHH", "nalco": "661415", "stanox": "27115", "crs_code": null, "description": null, "tps_description": "BOLSOVER COALITE (FHH)"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTC133", "nalco": "136019", "stanox": "70315", "crs_code": null, "description": null, "tps_description": "BLETCHLEY SIGNAL TK4133"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTCCAM", "nalco": "136028", "stanox": "70295", "crs_code": null, "description": null, "tps_description": "BLETCHLEY CAMBRIDGE SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTCCE", "nalco": "136015", "stanox": "70307", "crs_code": null, "description": null, "tps_description": "BLETCHLEY CE SDGS"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTCCS", "nalco": "136002", "stanox": "70309", "crs_code": "XBL", "description": null, "tps_description": "BLETCHLEY C.S."}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTCDGL", "nalco": "136064", "stanox": "70299", "crs_code": null, "description": null, "tps_description": "BLETCHLEY RELIEF 1"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTCDRJ", "nalco": "136043", "stanox": "70312", "crs_code": null, "description": null, "tps_description": "BLETCHLEY DRAYTON ROAD JN"}}
+{"TiplocV1": {"transaction_type": "Create", "tiploc_code": "BLTCFHH", "nalco": "136061", "stanox": "70313", "crs_code": null, "description": null, "tps_description": "BLETCHLEY FREIGHT DEPOT FH"}}
